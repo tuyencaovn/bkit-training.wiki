@@ -1,4 +1,3 @@
-# Java 8 Stream API
 ![Stream API](https://www.jadeglobal.com/sites/default/files/inline-images/Introduction-to-Java-8-Stream-API-info.jpg)
 ## What Stream API?
 Stream represents a sequence of objects from a source, which supports aggregate operations.
