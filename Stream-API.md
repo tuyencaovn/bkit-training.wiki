@@ -9,9 +9,13 @@ class GenericClass<T > {
 ```
 ## Ways to create stream
 ## Stream's properties
-**Non interfering**[^1]
-Stream can not modify or mutate it's source. For example in [Class](https://github.com/vlsidlyarevich/stream-api-examples/blob/master) stream will not add new values to collection.[^1]
-**Streams are stateless**[^1]
+**Non interfering**
+
+Stream can not modify or mutate it's source. For example in [Class](https://github.com/vlsidlyarevich/stream-api-examples/blob/master) stream will not add new values to collection.
+
+**Streams are stateless**
+
+
 Streams aren't depends on outer conditions.
 ## Stream operations
 There is three types of operations in streams:
