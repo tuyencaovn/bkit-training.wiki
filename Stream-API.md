@@ -8,6 +8,18 @@ class GenericClass<T > {
 }
 ```
 ## Ways to create stream
+```java
+Stream.empty();
+Stream.of(obj);
+collection.stream();
+Stream.iterate(0, n -> n + 1).limit(2);
+Stream generatedStream = Stream.generate(Math::random).limit(5L);
+Stream buildedStream = Stream.builder()
+            .add("Java 8")
+            .add("Stream")
+            .add("tutorial")
+            .build();
+```
 ## Stream's properties
 **Non interfering**
 
