@@ -36,6 +36,6 @@ Stream can not modify or mutate it's source. For example in [Class](https://gith
 Streams aren't depends on outer conditions.
 ## Stream operations
 There is three types of operations in streams:
-* Intermediate operations (distinct,filter,map,flatMap,peek,sorted,limit,skip,unordered,parallel,sequential)
-* Terminal operations (allMatch,anyMatch,noneMatch,findAny,findFirst,forEach,iterator,reduce,collect)
-* Short-circuiting (find*,*Match,limit) e.g. 5 terminal commands-all match and find, and one limit command
+* Intermediate operations (distinct, filter, map, flatMap, peek, sorted, limit, skip, unordered, parallel, sequential)
+* Terminal operations (allMatch, anyMatch, noneMatch, findAny, findFirst, forEach, iterator, reduce, collect)
+* Short-circuiting (find, match, limit) e.g. 5 terminal commands-all match and find, and one limit command
