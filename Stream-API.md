@@ -80,16 +80,22 @@ Stream buildedStream = Stream.builder()
             .build();
 ```
 ## Stream's properties
-**Non interfering**
+**No Storage**
+A stream is not a data structure that stores elements; instead, it conveys elements from a source such as a data structure, an array, a generator function, or an i/o channel, through a pipeline of computational operations.
 
-Stream can not modify or mutate it's source. For example in [Class](https://github.com/vlsidlyarevich/stream-api-examples/blob/master) stream will not add new values to collection.
+**Functional in nature.**
+An operation on a stream produces a result but does not modify its source.
 
-**Streams are stateless**
+**Lazy seeking**
+Streams are lazy because intermediate operations are not evaluated unless a terminal operation is invoked.
 
+**Possibly unbounded**
+While collections have a finite size, streams need not. short-circuiting operations such as limit(n) or findfirst() can allow computations on infinite streams to be complete in a finite time.
 
-Streams aren't depends on outer conditions.
+**Consumable**
+The elements of a stream are only visited once during the life of a stream. like an iterator, a new stream must be generated to revisit the same elements of the source.
 ## Stream operations
-There is three types of operations in streams:
+There are three types of operations in streams:
 * Intermediate operations: Return another stream as a result, they can be chained together to form a pipeline of operations. (distinct, filter, map, flatMap, peek, sorted, limit, skip, unordered, parallel, sequential)
 * Terminal operations: Return a single value. Terminal operations can not be chained together (allMatch, anyMatch, noneMatch, findAny, findFirst, forEach, iterator, reduce, collect)
 * Short-circuiting (find, match, limit) e.g. 5 terminal commands-all match and find, and one limit command
