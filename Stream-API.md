@@ -69,7 +69,7 @@ Stream buildedStream = Stream.builder()
             .add("tutorial")
             .build();
 ```
-## Stream's properties
+## Stream properties
 **No Storage**
 A stream is not a data structure that stores elements; instead, it conveys elements from a source such as a data structure, an array, a generator function, or an i/o channel, through a pipeline of computational operations.
 
