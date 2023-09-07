@@ -1,6 +1,7 @@
-![Stream API](https://www.jadeglobal.com/sites/default/files/inline-images/Introduction-to-Java-8-Stream-API-info.jpg)
 ## What Stream API?
 A stream represents a sequence of objects from a source, which supports aggregate operations.
+
+![Stream components](https://images.viblo.asia/retina/beffbd1b-0bbc-4da7-95e1-6e67bea614dc.png)
 
 **Source** − Stream takes Collections, Arrays, or I/O resources as input source.
 blah
