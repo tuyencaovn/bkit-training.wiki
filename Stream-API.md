@@ -2,15 +2,6 @@
 A stream represents a sequence of objects from a source, which supports aggregate operations.
 
 ![Stream components](https://images.viblo.asia/retina/beffbd1b-0bbc-4da7-95e1-6e67bea614dc.png)
-
-**Source** − Stream takes Collections, Arrays, or I/O resources as input source.
-blah
-
-**Intermediate operation**
-blah
-
-**Terminal operation**
-blah
 ### Sample
 ```java
 public class StreamSample {
