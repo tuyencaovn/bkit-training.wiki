@@ -75,7 +75,7 @@ Function<String, Integer> getLength = str -> str.length();
 getLength.apply("John Doe"); // 3
 ```
 
-**Predicate<T >**
+**Predicate<<T>>**
 ```java
 Predicate<Integer> checkAge = age -> age > 18;
 checkAge.test(10); // false
