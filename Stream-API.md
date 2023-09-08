@@ -62,7 +62,7 @@ public class StreamSample {
 }
 ```
 
-## Functional interface
+## Functional Interface
 
 **Consumer&lt;T&gt;**
 ```java
@@ -76,7 +76,7 @@ Function<String, Integer> getLength = str -> str.length();
 getLength.apply("John Doe"); // 3
 ```
 
-**Predicate&lt;T&gt;>**
+**Predicate&lt;T&gt;**
 ```java
 Predicate<Integer> checkAge = age -> age > 18;
 checkAge.test(10); // false
@@ -88,7 +88,7 @@ Supplier<Double> generate = () -> Math.random(100);
 generate.get();
 ```
 
-## Stream generation
+## Stream Generation
 ```java
 Stream.empty();
 Stream.of(obj);
@@ -102,7 +102,7 @@ Stream buildedStream = Stream.builder()
   .add("tutorial")
   .build();
 ```
-## Stream characteristics
+## Stream Characteristics
 **No Storage**
 A stream is not a data structure that stores elements; instead, it conveys elements from a source such as a data structure, an array, a generator function, or an i/o channel, through a pipeline of computational operations.
 
