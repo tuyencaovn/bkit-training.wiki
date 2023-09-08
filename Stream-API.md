@@ -1,5 +1,5 @@
 ## What Stream API?
-A stream represents a sequence of objects from a source, which supports aggregate operations.
+A sequence of elements supporting sequential and parallel aggregate operations.
 
 ![Stream components](https://images.viblo.asia/retina/beffbd1b-0bbc-4da7-95e1-6e67bea614dc.png)
 ## Why Stream API?
