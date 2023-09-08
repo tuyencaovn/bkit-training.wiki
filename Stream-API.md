@@ -82,7 +82,7 @@ Supplier<Double> generate = () -> Math.random(100);
 generate.get();
 ```
 
-## Streams generation
+## Stream generation
 ```java
 Stream.empty();
 Stream.of(obj);
