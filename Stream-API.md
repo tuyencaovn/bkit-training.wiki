@@ -1,6 +1,11 @@
 ## What Stream API?
 A sequence of elements supporting sequential and parallel aggregate operations.
-
+```java
+int sum = widgets.stream()
+  .filter(w -> w.getColor() == RED)
+  .mapToInt(w -> w.getWeight())
+  .sum();
+```
 ![Stream components](https://images.viblo.asia/retina/beffbd1b-0bbc-4da7-95e1-6e67bea614dc.png)
 ## Why Stream API?
 ```java
