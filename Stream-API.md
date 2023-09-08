@@ -102,6 +102,13 @@ Stream buildedStream = Stream.builder()
   .add("tutorial")
   .build();
 ```
+
+## Stream Operations
+There are three types of operations in streams:
+* Intermediate operations: Return another stream as a result, they can be chained together to form a pipeline of operations. (distinct, filter, map, flatMap, peek, sorted, limit, skip, unordered, parallel, sequential)
+* Terminal operations: Return a single value. Terminal operations can not be chained together (allMatch, anyMatch, noneMatch, findAny, findFirst, forEach, iterator, reduce, collect)
+* Short-circuiting (find, match, limit) e.g. 5 terminal commands-all match and find, and one limit command
+
 ## Stream Characteristics
 **No Storage**
 A stream is not a data structure that stores elements; instead, it conveys elements from a source such as a data structure, an array, a generator function, or an i/o channel, through a pipeline of computational operations.
@@ -117,8 +124,3 @@ While collections have a finite size, streams need not. short-circuiting operati
 
 **Consumable**
 The elements of a stream are only visited once during the life of a stream. like an iterator, a new stream must be generated to revisit the same elements of the source.
-## Stream operations
-There are three types of operations in streams:
-* Intermediate operations: Return another stream as a result, they can be chained together to form a pipeline of operations. (distinct, filter, map, flatMap, peek, sorted, limit, skip, unordered, parallel, sequential)
-* Terminal operations: Return a single value. Terminal operations can not be chained together (allMatch, anyMatch, noneMatch, findAny, findFirst, forEach, iterator, reduce, collect)
-* Short-circuiting (find, match, limit) e.g. 5 terminal commands-all match and find, and one limit command
