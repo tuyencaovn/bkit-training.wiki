@@ -96,10 +96,10 @@ Stream.iterate(0, n -> n + 1).limit(2);
 Stream generatedStream = Stream.generate(Math::random).limit(5L);
 Stream<String> lines = Files.lines("data.txt");
 Stream buildedStream = Stream.builder()
-            .add("Java 8")
-            .add("Stream")
-            .add("tutorial")
-            .build();
+  .add("Java 8")
+  .add("Stream")
+  .add("tutorial")
+  .build();
 ```
 ## Stream characteristics
 **No Storage**
