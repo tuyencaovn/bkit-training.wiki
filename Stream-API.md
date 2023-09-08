@@ -63,25 +63,26 @@ public class StreamSample {
 ```
 
 ## Functional interface
-**Consumer<T,>**
+
+**Consumer&lt;T&gt;**
 ```java
 Consumer<Integer> print = num -> System.out.println(num);
 print.accept(3); // 3
 ```
 
-**Function<T, R>**
+**Function&lt;T,R&gt;**
 ```java
 Function<String, Integer> getLength = str -> str.length();
 getLength.apply("John Doe"); // 3
 ```
 
-**Predicate<T,>**
+**Predicate&lt;T&gt;>**
 ```java
 Predicate<Integer> checkAge = age -> age > 18;
 checkAge.test(10); // false
 ```
 
-**Supplier<T,>**
+**Supplier&lt;T&gt;**
 ```java
 Supplier<Double> generate = () -> Math.random(100);
 generate.get();
