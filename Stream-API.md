@@ -55,6 +55,33 @@ public class StreamSample {
         }
     }
 }
+## Functional interface
+Consumer<T>
+
+```java
+Consumer<Integer> print = num -> System.out.println(num);
+print.accept(3); // 3
+```
+
+Function<T, R>
+
+```java
+Function<String, Integer> getLength = str -> str.length();
+getLength.apply("John Doe"); // 3
+```
+
+Predicate<T>
+
+```java
+Predicate<Integer> checkAge = age -> age > 18;
+checkAge.test(10); // false
+```
+
+Supplier<T>
+
+```java
+Supplier<Double> generate = () -> Math.random(100);
+generate.get();
 ```
 ## How to generate Streams?
 ```java
