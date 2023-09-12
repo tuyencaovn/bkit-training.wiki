@@ -92,6 +92,52 @@ public class BlockingOperationExample {
 ```
 # Asynchronous I/O Example
 ```java
+import java.nio.file.*;
+import java.util.concurrent.*;
+
+public class AsynchronousIOExample {
+    public static void main(String[] args) {
+        // Create an ExecutorService for managing asynchronous tasks
+        ExecutorService executor = Executors.newFixedThreadPool(2);
+
+        // Asynchronously read a file
+        CompletableFuture<Void> readFuture = CompletableFuture.runAsync(() -> {
+            Path filePath = Paths.get("sample.txt");
+            try {
+                byte[] data = Files.readAllBytes(filePath);
+                String content = new String(data);
+                System.out.println("Read content: " + content);
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
+        }, executor);
+
+        // Asynchronously write to a file
+        CompletableFuture<Void> writeFuture = CompletableFuture.runAsync(() -> {
+            Path filePath = Paths.get("output.txt");
+            try {
+                String textToWrite = "Hello, asynchronous I/O!";
+                byte[] data = textToWrite.getBytes();
+                Files.write(filePath, data);
+                System.out.println("Write completed.");
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
+        }, executor);
+
+        // Wait for both asynchronous tasks to complete
+        CompletableFuture<Void> combinedFuture = CompletableFuture.allOf(readFuture, writeFuture);
+        try {
+            combinedFuture.get(); // Wait for both tasks to finish
+        } catch (InterruptedException | ExecutionException e) {
+            e.printStackTrace();
+        }
+
+        // Shutdown the ExecutorService
+        executor.shutdown();
+    }
+}
+
 ```
 
 # Best Practices
