@@ -140,6 +140,43 @@ public class AsynchronousIOExample {
 
 ```
 
+## Timeouts Example
+```java
+import java.util.concurrent.*;
+
+public class TimeoutExample {
+
+    public static void main(String[] args) {
+        // Create an ExecutorService with a single thread
+        ExecutorService executor = Executors.newSingleThreadExecutor();
+
+        // Define a task that takes some time to complete (simulated)
+        Callable<String> longRunningTask = () -> {
+            // Simulate a time-consuming operation
+            Thread.sleep(3000);
+            return "Task completed successfully";
+        };
+
+        // Submit the task for execution and get a Future
+        Future<String> future = executor.submit(longRunningTask);
+
+        try {
+            // Set a timeout for the task
+            String result = future.get(2, TimeUnit.SECONDS); // Timeout after 2 seconds
+            System.out.println(result);
+        } catch (TimeoutException e) {
+            System.err.println("Task timed out. Cancelling...");
+            future.cancel(true); // Cancel the task if it times out
+        } catch (InterruptedException | ExecutionException e) {
+            e.printStackTrace();
+        } finally {
+            executor.shutdown(); // Shutdown the executor service
+        }
+    }
+}
+
+```
+
 # Best Practices
 * Properly manage threads and resources.
 * Implement error handling and timeouts.
