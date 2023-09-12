@@ -1,0 +1,84 @@
+# Streams:
+
+* Concept of byte streams vs. character streams.
+
+* InputStream and OutputStream classes.
+
+* FileInputStream, FileOutputStream, BufferedInputStream, and BufferedOutputStream.
+
+* Reader and Writer classes, including FileReader and FileWriter.
+
+# Buffering:
+
+* How buffering improves IO performance.
+
+* BufferedReader and BufferedWriter.
+
+# Data Streams:
+
+Working with primitive data types using DataInputStream and DataOutputStream.
+
+# Object Serialization:
+
+* The concept of object serialization and why it's needed.
+
+* ObjectInputStream and ObjectOutputStream.
+
+* The Serializable interface.
+
+# File Handling:
+
+* File class and its methods for file and directory handling.
+
+* File attributes, checking file permissions, and file path manipulation.
+
+# Random Access Files:
+
+* RandomAccessFile class.
+
+* Reading from and writing to any part of a file.
+
+# Piped Streams:
+
+* Using piped streams for inter-thread communication.
+
+* PipedInputStream and PipedOutputStream.
+
+# Filter Streams:
+
+* Purpose and use cases for filter streams.
+
+* FilterInputStream and FilterOutputStream.
+
+# Console IO:
+
+* System.in, System.out, and System.err.
+
+* Console class and its methods.
+
+# Stream chaining:
+
+How to chain multiple stream classes to achieve desired data processing.
+
+# Exception Handling in IO:
+
+* Handling IOException, FileNotFoundException, and other IO-related exceptions.
+
+* Importance of closing streams and the try-with-resources statement.
+
+# Compression:
+
+* Using IO streams to compress and decompress data.
+
+* Working with GZIPInputStream and GZIPOutputStream.
+
+# Charsets and Encoding:
+
+* Understanding character encoding and how Java handles it.
+
+* InputStreamReader and OutputStreamWriter.
+
+# Performance Tips:
+
+Best practices for IO operations.
+
