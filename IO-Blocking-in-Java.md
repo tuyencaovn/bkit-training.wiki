@@ -47,6 +47,48 @@ public class BlockingFileInputStreamExample {
 
 # Multithreading Example
 ```java
+public class BlockingOperationExample {
+    public static void main(String[] args) {
+        // Create and start two threads
+        Thread thread1 = new Thread(new BlockingTask("Thread 1"));
+        Thread thread2 = new Thread(new BlockingTask("Thread 2"));
+        thread1.start();
+        thread2.start();
+
+        // Wait for both threads to finish
+        try {
+            thread1.join();
+            thread2.join();
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println("All threads have finished.");
+    }
+
+    static class BlockingTask implements Runnable {
+        private final String name;
+
+        public BlockingTask(String name) {
+            this.name = name;
+        }
+
+        @Override
+        public void run() {
+            System.out.println(name + " started.");
+
+            // Simulate a blocking operation (e.g., I/O or sleep)
+            try {
+                Thread.sleep(2000); // Simulate a 2-second blocking operation
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+
+            System.out.println(name + " completed.");
+        }
+    }
+}
+
 ```
 # Asynchronous I/O Example
 ```java
