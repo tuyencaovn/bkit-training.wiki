@@ -5,6 +5,30 @@
 * Data availability: Threads may block if there's no data to read or if the write operation is slow.
 # Example of I/O Blocking
 ```java
+import java.io.FileInputStream;
+import java.io.IOException;
+
+public class BlockingFileInputStreamExample {
+
+    public static void main(String[] args) {
+        String filePath = "example.txt";
+
+        try {
+            FileInputStream fileInputStream = new FileInputStream(filePath);
+
+            int byteRead;
+            while ((byteRead = fileInputStream.read()) != -1) {
+                // Process the byte read from the file (e.g., write to another file or perform some operation)
+                System.out.print((char) byteRead);
+            }
+
+            fileInputStream.close();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}
+
 ```
 # Impact of I/O Blocking
 * Reduced application responsiveness: When one thread blocks, the entire application can become unresponsive.
