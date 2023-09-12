@@ -7,7 +7,7 @@
 * Synchronous nature: Many Java I/O operations are synchronous, meaning the thread waits for completion.
 * Data availability: Threads may be blocked if there's no data to read or if the write operation is slow.
 
-# Example of I/O Blocking
+## Example of I/O Blocking
 ```java
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -45,7 +45,7 @@ public class BlockingFileInputStreamExample {
 * Asynchronous I/O: Use non-blocking or asynchronous I/O APIs, such as Java NIO (New I/O), to avoid blocking.
 * Timeouts: Implement timeout mechanisms to prevent indefinite blocking.
 
-# Multithreading Example
+## Multithreading Example
 ```java
 public class BlockingOperationExample {
   public static void main(String[] args) {
@@ -90,7 +90,7 @@ public class BlockingOperationExample {
 }
 
 ```
-# Asynchronous I/O Example
+## Asynchronous I/O Example
 ```java
 import java.nio.file.*;
 import java.util.concurrent.*;
