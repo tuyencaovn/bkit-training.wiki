@@ -2,7 +2,7 @@
 * Define I/O blocking as a situation where a thread is delayed or "blocked" while waiting for an I/O operation to complete.
 * Common I/O operations that can lead to blocking, such as reading from files, network sockets, or user input.
 
-# Why Does I/O Blocking Occur?
+# Why Does I/O Blocking?
 * Limited I/O resources: Hardware limitations or external dependencies can slow down I/O operations.
 * Synchronous nature: Many Java I/O operations are synchronous, meaning the thread waits for completion.
 * Data availability: Threads may be blocked if there's no data to read or if the write operation is slow.
