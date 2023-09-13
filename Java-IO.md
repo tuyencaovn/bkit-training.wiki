@@ -1,3 +1,5 @@
+![IO Stream](https://media.geeksforgeeks.org/wp-content/uploads/20191127121553/Java-stream-classification-filetype2.png)
+
 # Streams:
 
 * Concept of byte streams vs. character streams.
