@@ -9,28 +9,29 @@
 
 ## Example of I/O Blocking
 ```java
-import java.io.FileInputStream;
+import java.io.FileWriter;
 import java.io.IOException;
 
-public class BlockingFileInputStreamExample {
+public class IOBlockingExample {
+  public static void main(String[] args) {
+    // Simulating I/O Blocking with File Operations
 
-    public static void main(String[] args) {
-        String filePath = "example.txt";
+    try {
+      // Open a file for writing
+      FileWriter writer = new FileWriter("example.txt");
 
-        try {
-            FileInputStream fileInputStream = new FileInputStream(filePath);
+      // Perform a blocking I/O operation (writing to the file)
+      writer.write("Hello, I/O Blocking!");
 
-            int byteRead;
-            while ((byteRead = fileInputStream.read()) != -1) {
-                // Process the byte read from the file (e.g., write to another file or perform some operation)
-                System.out.print((char) byteRead);
-            }
+      // The program waits until the write operation is complete and the file is closed
+      writer.close();
 
-            fileInputStream.close();
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
+      // Continue with other operations
+      System.out.println("File operation completed.");
+    } catch (IOException e) {
+      e.printStackTrace();
     }
+  }
 }
 
 ```
