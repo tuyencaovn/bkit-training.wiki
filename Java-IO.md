@@ -95,6 +95,18 @@ How to chain multiple stream classes to achieve desired data processing.
 https://www.geeksforgeeks.org/inputstreamreader-class-in-java/
 
 # Performance Tips
-
 Best practices for IO operations.
+
+* Use Buffered I/O
+* Close Resources Properly
+* Use the NIO Package
+* Avoid String Concatenation
+* Handle Exceptions Gracefully
+* Use Proper Character Encoding
+* Check for File Existence
+* Use Proper Path Handling
+* Implement Proper Error Handling
+* Consider Performance Impact
+* Monitor Resource Usage
+* Validate Input Data
 
