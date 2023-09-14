@@ -92,6 +92,8 @@ How to chain multiple stream classes to achieve desired data processing.
 
 * InputStreamReader and OutputStreamWriter.
 
+https://www.geeksforgeeks.org/inputstreamreader-class-in-java/
+
 # Performance Tips:
 
 Best practices for IO operations.
