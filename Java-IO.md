@@ -1,6 +1,6 @@
 ![IO Stream](https://media.geeksforgeeks.org/wp-content/uploads/20191127121553/Java-stream-classification-filetype2.png)
 
-# Streams:
+# Streams
 
 * Concept of byte streams vs. character streams.
 
@@ -10,7 +10,7 @@
 
 * Reader and Writer classes, including FileReader and FileWriter.
 
-# Buffering:
+# Buffering
 
 * How buffering improves IO performance.
 
@@ -24,7 +24,7 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 
 [https://www.geeksforgeeks.org/dataoutputstream-in-java/](https://www.geeksforgeeks.org/dataoutputstream-in-java/)
 
-# Object Serialization:
+# Object Serialization
 
 * The concept of object serialization and why it's needed.
 
@@ -54,7 +54,7 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 [https://www.geeksforgeeks.org/java-io-pipedinputstream-class-java/](https://www.geeksforgeeks.org/java-io-pipedinputstream-class-java/)
 
 
-# Filter Streams:
+# Filter Streams
 
 * Purpose and use cases for filter streams.
 
@@ -64,7 +64,7 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 
 [https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/](https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/)
 
-# Console IO:
+# Console IO
 
 * System.in, System.out, and System.err.
 
@@ -74,19 +74,19 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 
 How to chain multiple stream classes to achieve desired data processing.
 
-# Exception Handling in IO:
+# Exception Handling in IO
 
 * Handling IOException, FileNotFoundException, and other IO-related exceptions.
 
 * Importance of closing streams and the try-with-resources statement.
 
-# Compression:
+# Compression
 
 * Using IO streams to compress and decompress data.
 
 * Working with GZIPInputStream and GZIPOutputStream.
 
-# Charsets and Encoding:
+# Charsets and Encoding
 
 * Understanding character encoding and how Java handles it.
 
@@ -94,7 +94,7 @@ How to chain multiple stream classes to achieve desired data processing.
 
 https://www.geeksforgeeks.org/inputstreamreader-class-in-java/
 
-# Performance Tips:
+# Performance Tips
 
 Best practices for IO operations.
 
