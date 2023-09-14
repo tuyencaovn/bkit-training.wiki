@@ -65,10 +65,11 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 [https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/](https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/)
 
 # Console IO
-
-* System.in, System.out, and System.err.
-
-* Console class and its methods.
+* It is used to read from and write to the console, if one exists.
+* Console is primarily a convenience class because most of its functionality is available through System.in and System.out. However, its use can simplify some types of console interactions, especially when reading strings from the console.
+* Console supplies no constructors. Instead, a Console object is obtained by calling System.console( )
+* It provides methods to read text and password. The java.io.Console class is attached with system console internally.
+* Methods: writer, reader, format, printf, readPassword, readLine, flush
 
 # Stream chaining:
 
