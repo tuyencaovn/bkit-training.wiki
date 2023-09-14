@@ -20,6 +20,10 @@
 
 Working with primitive data types using DataInputStream and DataOutputStream.
 
+[https://www.geeksforgeeks.org/java-io-datainputstream-class-java-set-1/](https://www.geeksforgeeks.org/java-io-datainputstream-class-java-set-1/)
+
+[https://www.geeksforgeeks.org/dataoutputstream-in-java/](https://www.geeksforgeeks.org/dataoutputstream-in-java/)
+
 # Object Serialization:
 
 * The concept of object serialization and why it's needed.
@@ -47,11 +51,18 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 
 * PipedInputStream and PipedOutputStream.
 
+[https://www.geeksforgeeks.org/java-io-pipedinputstream-class-java/](https://www.geeksforgeeks.org/java-io-pipedinputstream-class-java/)
+
+
 # Filter Streams:
 
 * Purpose and use cases for filter streams.
 
 * FilterInputStream and FilterOutputStream.
+
+[https://www.geeksforgeeks.org/java-io-filterinputstream-class-in-java/](https://www.geeksforgeeks.org/java-io-filterinputstream-class-in-java/)
+
+[https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/](https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/)
 
 # Console IO:
 
