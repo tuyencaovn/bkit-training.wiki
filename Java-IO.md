@@ -8,7 +8,7 @@
 * Character Streams – Java Character streams are the ones that are used to implement the input and output for 16-bit Unicode
 > Reader, Writer.
 
-> FileReader, FileWriter.
+> FileReader, FileWriter, BufferedReader, BufferedWriter.
 
 # Buffering
 
