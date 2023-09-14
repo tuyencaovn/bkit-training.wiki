@@ -1,13 +1,14 @@
 
 # Streams
 ![IO Stream](https://media.geeksforgeeks.org/wp-content/uploads/20191127121553/Java-stream-classification-filetype2.png)
-* Concept of byte streams vs. character streams.
+* Byte Streams – Java byte streams are the ones that are used to implement the input and output of 8-bit bytes
+> InputStream, OutputStream.
 
-* InputStream and OutputStream classes.
+> FileInputStream, FileOutputStream, BufferedInputStream, BufferedOutputStream.
+* Character Streams – Java Character streams are the ones that are used to implement the input and output for 16-bit Unicode
+> Reader, Writer.
 
-* FileInputStream, FileOutputStream, BufferedInputStream, and BufferedOutputStream.
-
-* Reader and Writer classes, including FileReader and FileWriter.
+> FileReader, FileWriter.
 
 # Buffering
 
