@@ -80,45 +80,6 @@ public final String readUTF() throws IOException;
 public final int skipBytes(int n)  // Skip a number of bytes
 ```
 
-# Object Serialization
-
-* Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes. Object streams (ObjectInputStream and ObjectOutputStream) go one step further to allow you to read and write entire objects (such as Date, ArrayList or any custom objects).
-
-* The ObjectInputStream and ObjectOutputStream can be used to serialize an object into a bit-stream and transfer it to/from an I/O streams, via these methods
-```java
-public final Object readObject() throws IOException, ClassNotFoundException;
-public final void writeObject(Object obj) throws IOException;
-```
-
-* Object that requires to be serialized must implement java.io.Serializable or java.io.Externalizable interface. Serializable interface is an empty interface (or tagged interface) with nothing declared. Its purpose is simply to declare that particular object is serializable.
-
-# File Handling -> Pending
-
-* File class and its methods for file and directory handling.
-
-* File attributes, checking file permissions, and file path manipulation.
-
-# Random Access Files
-* All the I/O streams covered so far are one-way streams. That is, they are either read-only input stream or write-only output stream. Furthermore, they are all sequential-access (or serial) streams, meant for reading and writing data sequentially. Nonetheless, it is sometimes necessary to read a file record directly as well as modifying existing records or inserting new records. The class RandomAccessFile provides supports for non-sequential, direct (or random) access to a disk file. RandomAccessFile is a two-way stream, supporting both input and output operations in the same stream.
-
-* RandomAccessFile can be treated as a huge byte array. You can use a file pointer (of type long), similar to array index, to access individual byte or group of bytes in primitive types (such as int and double). The file pointer is located at 0 when the file is opened. It advances automatically for every read and write operation by the number of bytes processed.
-
-![https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_RandomAccessFile.png](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_RandomAccessFile.png)
-
-```java
-RandomAccessFile f1 = new RandomAccessFile("filename", "r");
-RandomAccessFile f2 = new RandomAccessFile("filename", "rw");
-
-public void seek(long pos) throws IOException;
-// Positions the file pointer for subsequent read/write operation.
-public int skipBytes(int numBytes) throws IOException;
-// Moves the file pointer forward by the specified number of bytes.
-public long getFilePointer() throws IOException;
-// Gets the position of the current file pointer, in bytes, from the beginning of the file.
-public long length() throws IOException;
-// Returns the length of this file.
-```
-
 # Piped Streams
 
 Pipes in IO provide a link between two threads running in JVM at the same time. So, Pipes are used both as a source and destination.
@@ -181,6 +142,46 @@ try {
 [https://www.geeksforgeeks.org/java-io-filterinputstream-class-in-java/](https://www.geeksforgeeks.org/java-io-filterinputstream-class-in-java/)
 
 [https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/](https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/)
+# Object Serialization
+
+* Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes. Object streams (ObjectInputStream and ObjectOutputStream) go one step further to allow you to read and write entire objects (such as Date, ArrayList or any custom objects).
+
+* The ObjectInputStream and ObjectOutputStream can be used to serialize an object into a bit-stream and transfer it to/from an I/O streams, via these methods
+```java
+public final Object readObject() throws IOException, ClassNotFoundException;
+public final void writeObject(Object obj) throws IOException;
+```
+
+* Object that requires to be serialized must implement java.io.Serializable or java.io.Externalizable interface. Serializable interface is an empty interface (or tagged interface) with nothing declared. Its purpose is simply to declare that particular object is serializable.
+
+# File Handling -> Pending
+
+* File class and its methods for file and directory handling.
+
+* File attributes, checking file permissions, and file path manipulation.
+
+# Random Access Files
+* All the I/O streams covered so far are one-way streams. That is, they are either read-only input stream or write-only output stream. Furthermore, they are all sequential-access (or serial) streams, meant for reading and writing data sequentially. Nonetheless, it is sometimes necessary to read a file record directly as well as modifying existing records or inserting new records. The class RandomAccessFile provides supports for non-sequential, direct (or random) access to a disk file. RandomAccessFile is a two-way stream, supporting both input and output operations in the same stream.
+
+* RandomAccessFile can be treated as a huge byte array. You can use a file pointer (of type long), similar to array index, to access individual byte or group of bytes in primitive types (such as int and double). The file pointer is located at 0 when the file is opened. It advances automatically for every read and write operation by the number of bytes processed.
+
+![https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_RandomAccessFile.png](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_RandomAccessFile.png)
+
+```java
+RandomAccessFile f1 = new RandomAccessFile("filename", "r");
+RandomAccessFile f2 = new RandomAccessFile("filename", "rw");
+
+public void seek(long pos) throws IOException;
+// Positions the file pointer for subsequent read/write operation.
+public int skipBytes(int numBytes) throws IOException;
+// Moves the file pointer forward by the specified number of bytes.
+public long getFilePointer() throws IOException;
+// Gets the position of the current file pointer, in bytes, from the beginning of the file.
+public long length() throws IOException;
+// Returns the length of this file.
+```
+
+
 
 # Console IO
 * It is used to read from and write to the console, if one exists.
