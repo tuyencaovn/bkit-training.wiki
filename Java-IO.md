@@ -163,6 +163,46 @@ try {
     }
 ```
 
+```java
+try {
+  // Connect the input and output streams
+  in.connect(out);
+
+  // Thread for writing to the pipe
+  Thread writerThread = new Thread(() -> {
+      try {
+          // Simulate some data being written
+          out.write("Hello, Pipe!".getBytes());
+      } catch (IOException e) {
+          e.printStackTrace();
+      }
+  });
+
+  // Thread for reading from the pipe
+  Thread readerThread = new Thread(() -> {
+      try {
+          // Simulate reading data from the pipe
+          int data;
+          while ((data = in.read()) != -1) {
+              System.out.print((char) data);
+          }
+      } catch (IOException e) {
+          e.printStackTrace();
+      }
+  });
+
+  // Start both threads
+  writerThread.start();
+  readerThread.start();
+
+  // Wait for both threads to finish
+  writerThread.join();
+  readerThread.join();
+}
+catch (IOException | InterruptedException e) {
+ e.printStackTrace();
+}
+```
 
 # Filter Streams
 The primary purpose of filter streams is to facilitate data transformation and extraction based on specific criteria or conditions. Here are some common purposes and use cases for filter streams:
