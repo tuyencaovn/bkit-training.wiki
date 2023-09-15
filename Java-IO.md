@@ -237,6 +237,16 @@ public class GZIPDecompressionExample {
 
 # Charsets and Encoding
 * Java internally stores characters (char type) in a 16-bit UCS-2 character set. But the external data source/sink could store characters in another character set (e.g., US-ASCII, ISO-8859-x, UTF-8, UTF-16, and many others), in a fixed length of 8-bit or 16-bit, or in a variable length of 1 to 4 bytes. The FileReader/FileWriter introduced earlier uses the default charset for decoding/encoding, resulting in non-portable programs
+
+* Encoding is commonly used when working with input and output operations, such as reading from or writing to files, network streams, or communication protocols that use byte-based data.
+
+```java
+String text = "Hello, World!";
+byte[] utf8Bytes = text.getBytes(StandardCharsets.UTF_8);
+
+byte[] utf8Bytes = ...; // Load bytes from a source
+String decodedText = new String(utf8Bytes, StandardCharsets.UTF_8);
+```
 * To choose the charset, you need to use InputStreamReader and OutputStreamWriter. InputStreamReader and OutputStreamWriter are considered to be byte-to-character "bridge" streams.
 ```java
 public InputStreamReader(InputStream in)   // Use default charset
