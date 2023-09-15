@@ -13,6 +13,27 @@ Stream classification
 
 ![IO Stream](https://media.geeksforgeeks.org/wp-content/uploads/20191127121553/Java-stream-classification-filetype2.png)
 
+# Stream chaining
+
+The I/O streams are often layered or chained with other I/O streams, for purposes such as buffering, filtering, or data-format conversion (between raw bytes and primitive types). For example, we can layer a BufferedInputStream to a FileInputStream for buffered input, and stack a DataInputStream in front for formatted data input (using primitives such as int, double), as illustrated in the following diagrams.
+
+![https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png)
+
+```java
+try (FileInputStream fis = new FileInputStream(filePath);
+        InputStreamReader isr = new InputStreamReader(fis, StandardCharsets.UTF_8);
+        BufferedReader reader = new BufferedReader(isr)) {
+
+    String line;
+    while ((line = reader.readLine()) != null) {
+        System.out.println(line);
+    }
+} catch (IOException e) {
+    e.printStackTrace();
+}    
+```
+
+
 # Buffering -> Pending
 
 * How buffering improves IO performance.
@@ -168,25 +189,6 @@ try {
 * It provides methods to read text and password. The java.io.Console class is attached with system console internally.
 * Methods: writer, reader, format, printf, readPassword, readLine, flush
 
-# Stream chaining
-
-The I/O streams are often layered or chained with other I/O streams, for purposes such as buffering, filtering, or data-format conversion (between raw bytes and primitive types). For example, we can layer a BufferedInputStream to a FileInputStream for buffered input, and stack a DataInputStream in front for formatted data input (using primitives such as int, double), as illustrated in the following diagrams.
-
-![https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png)
-
-```java
-try (FileInputStream fis = new FileInputStream(filePath);
-        InputStreamReader isr = new InputStreamReader(fis, StandardCharsets.UTF_8);
-        BufferedReader reader = new BufferedReader(isr)) {
-
-    String line;
-    while ((line = reader.readLine()) != null) {
-        System.out.println(line);
-    }
-} catch (IOException e) {
-    e.printStackTrace();
-}    
-```
 
 # Exception Handling in IO
 In Java, exception handling in input and output (I/O) operations is crucial to handle potential errors that can occur while reading from or writing to files, streams, or other I/O sources. Common exceptions that can be encountered during I/O operations include:
