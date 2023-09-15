@@ -103,9 +103,11 @@ public long length() throws IOException;
 
 # Piped Streams:
 
-* Using piped streams for inter-thread communication.
+Pipes in IO provide a link between two threads running in JVM at the same time. So, Pipes are used both as a source and destination.
 
-* PipedInputStream and PipedOutputStream.
+* PipedInputStream is also piped with PipedOutputStream. So, data can be written using PipedOutputStream and can be written using PipedInputStream.But, using both threads at the same time will create a deadlock for the threads.
+* A pipe is said to be broken if a thread that was providing data bytes to the connected piped output stream is no longer alive.
+
 
 [https://www.geeksforgeeks.org/java-io-pipedinputstream-class-java/](https://www.geeksforgeeks.org/java-io-pipedinputstream-class-java/)
 
