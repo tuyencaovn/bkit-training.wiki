@@ -101,7 +101,7 @@ public long length() throws IOException;
 // Returns the length of this file.
 ```
 
-# Piped Streams:
+# Piped Streams
 
 Pipes in IO provide a link between two threads running in JVM at the same time. So, Pipes are used both as a source and destination.
 
