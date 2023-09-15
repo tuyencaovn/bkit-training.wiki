@@ -32,13 +32,16 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 
 # Object Serialization
 
-* The concept of object serialization and why it's needed.
+* Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes. Object streams (ObjectInputStream and ObjectOutputStream) go one step further to allow you to read and write entire objects (such as Date, ArrayList or any custom objects).
 
-* ObjectInputStream and ObjectOutputStream.
+* The ObjectInputStream and ObjectOutputStream can be used to serialize an object into a bit-stream and transfer it to/from an I/O streams, via these methods
+```java
+public final Object readObject() throws IOException, ClassNotFoundException;
+public final void writeObject(Object obj) throws IOException;
+```
 
-* The Serializable interface.
+* Object that requires to be serialized must implement java.io.Serializable or java.io.Externalizable interface. Serializable interface is an empty interface (or tagged interface) with nothing declared. Its purpose is simply to declare that particular object is serializable.
 
-[https://www.geeksforgeeks.org/java-io-objectinputstream-class-java-set-1/](https://www.geeksforgeeks.org/java-io-objectinputstream-class-java-set-1/)
 # File Handling:
 
 * File class and its methods for file and directory handling.
