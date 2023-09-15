@@ -22,7 +22,7 @@ Stream I/O operations involve three steps:
 
 * BufferedReader and BufferedWriter.
 
-# Data Streams:
+# Data Streams
 
 Working with primitive data types using DataInputStream and DataOutputStream.
 
