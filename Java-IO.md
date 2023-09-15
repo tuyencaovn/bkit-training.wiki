@@ -24,9 +24,43 @@ Stream I/O operations involve three steps:
 
 # Data Streams
 
-Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes.
+* Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes.
 
-DataInputStream and DataOutputStream.
+* The DataInputStream and DataOutputStream can be stacked on top of any InputStream and OutputStream to parse the raw bytes so as to perform I/O operations in the desired data format, such as int and double.
+
+
+```java
+DataInputStream in = new DataInputStream(
+                        new BufferedInputStream(
+                           new FileInputStream("in.dat")));
+
+```
+
+* DataInputStream implements DataInput interface, which provides methods to read formatted primitive data and String, such as:
+```java
+// 8 Primitives
+public final int readInt() throws IOExcpetion;       // Read 4 bytes and convert into int
+public final double readDoube() throws IOExcpetion;  // Read 8 bytes and convert into double 
+public final byte readByte() throws IOExcpetion;
+public final char readChar() throws IOExcpetion;
+public final short readShort() throws IOExcpetion;
+public final long readLong() throws IOExcpetion;
+public final boolean readBoolean() throws IOExcpetion;    // Read 1 byte. Convert to false if zero
+public final float readFloat() throws IOExcpetion;
+ 
+public final int readUnsignedByte() throws IOExcpetion;   // Read 1 byte in [0, 255] upcast to int
+public final int readUnsignedShort() throws IOExcpetion;  // Read 2 bytes in [0, 65535], same as char, upcast to int
+public final void readFully(byte[] b, int off, int len) throws IOException;
+public final void readFully(byte[] b) throws IOException;
+ 
+// Strings
+public final String readLine() throws IOException;
+     // Read a line (until newline), convert each byte into a char - no unicode support.
+public final String readUTF() throws IOException;
+    // read a UTF-encoded string with first two bytes indicating its UTF bytes length
+ 
+public final int skipBytes(int n)  // Skip a number of bytes
+```
 
 [https://www.geeksforgeeks.org/java-io-datainputstream-class-java-set-1/](https://www.geeksforgeeks.org/java-io-datainputstream-class-java-set-1/)
 
