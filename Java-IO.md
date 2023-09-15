@@ -189,13 +189,14 @@ try (FileInputStream fis = new FileInputStream(filePath);
 ```
 
 # Exception Handling in IO
+In Java, exception handling in input and output (I/O) operations is crucial to handle potential errors that can occur while reading from or writing to files, streams, or other I/O sources. Common exceptions that can be encountered during I/O operations include:
 
 * IOException: This is a generic exception that is thrown when an IO operation fails for some reason. It's often the parent class of more specific IO-related exceptions.
 * FileNotFoundException: Thrown when an attempt to open a file or a resource fails because the specified file/resource does not exist.
 * EOFException: This stands for "End of File Exception" and is thrown when an attempt to read beyond the end of a file is made.
 * FileAlreadyExistsException: Thrown when you try to create a file, but a file with the same name already exists.
 
-Importance of closing streams and the try-with-resources statement.
+Closing streams is crucial in Java to ensure proper resource management and prevent resource leaks. Failing to close streams can lead to a range of issues, including data corruption, memory leaks, and potential security vulnerabilities. The try-with-resources statement improves the process of closing streams and other resources.
 
 # Compression
 The classes ZipInputStream and ZipOutputStream (in package java.util) support reading and writing of compressed data in ZIP format. The classes GZIPInputStream and GZIPOutputStream (in package java.util) support reading and writing of compressed data in GZIP format.
