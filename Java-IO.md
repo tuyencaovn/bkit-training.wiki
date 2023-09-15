@@ -55,6 +55,15 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 ```java
 RandomAccessFile f1 = new RandomAccessFile("filename", "r");
 RandomAccessFile f2 = new RandomAccessFile("filename", "rw");
+
+public void seek(long pos) throws IOException;
+// Positions the file pointer for subsequent read/write operation.
+public int skipBytes(int numBytes) throws IOException;
+// Moves the file pointer forward by the specified number of bytes.
+public long getFilePointer() throws IOException;
+// Gets the position of the current file pointer, in bytes, from the beginning of the file.
+public long length() throws IOException;
+// Returns the length of this file.
 ```
 
 # Piped Streams:
