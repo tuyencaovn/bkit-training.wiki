@@ -71,9 +71,11 @@ Working with primitive data types using DataInputStream and DataOutputStream.
 * It provides methods to read text and password. The java.io.Console class is attached with system console internally.
 * Methods: writer, reader, format, printf, readPassword, readLine, flush
 
-# Stream chaining:
+# Stream chaining
 
-How to chain multiple stream classes to achieve desired data processing.
+The I/O streams are often layered or chained with other I/O streams, for purposes such as buffering, filtering, or data-format conversion (between raw bytes and primitive types). For example, we can layer a BufferedInputStream to a FileInputStream for buffered input, and stack a DataInputStream in front for formatted data input (using primitives such as int, double), as illustrated in the following diagrams.
+
+![https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png)
 
 # Exception Handling in IO
 
