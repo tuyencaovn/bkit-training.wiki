@@ -6,15 +6,14 @@ Stream I/O operations involve three steps:
 * Open an input/output stream associated with a physical device (e.g., file, network, console/keyboard), by constructing an appropriate I/O stream instance.
 * Read from the opened input stream until "end-of-stream" encountered, or write to the opened output stream (and optionally flush the buffered output).
 * Close the input/output stream.
-![IO Stream](https://media.geeksforgeeks.org/wp-content/uploads/20191127121553/Java-stream-classification-filetype2.png)
-* Byte Streams – Java byte streams are the ones that are used to implement the input and output of 8-bit bytes
-> InputStream, OutputStream.
 
-> FileInputStream, FileOutputStream, BufferedInputStream, BufferedOutputStream.
+Stream classification:
+* Byte Streams – Java byte streams are the ones that are used to implement the input and output of 8-bit bytes
 * Character Streams – Java Character streams are the ones that are used to implement the input and output for 16-bit Unicode
-> Reader, Writer.
 
 > FileReader, FileWriter, BufferedReader, BufferedWriter.
+
+![IO Stream](https://media.geeksforgeeks.org/wp-content/uploads/20191127121553/Java-stream-classification-filetype2.png)
 
 # Buffering -> Pending
 
