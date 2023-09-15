@@ -108,8 +108,50 @@ Pipes in IO provide a link between two threads running in JVM at the same time. 
 * PipedInputStream is also piped with PipedOutputStream. So, data can be written using PipedOutputStream and can be written using PipedInputStream.But, using both threads at the same time will create a deadlock for the threads.
 * A pipe is said to be broken if a thread that was providing data bytes to the connected piped output stream is no longer alive.
 
+```java
+try {
+      // Create a PipedInputStream and a PipedOutputStream
+      PipedInputStream inputStream = new PipedInputStream();
+      PipedOutputStream outputStream = new PipedOutputStream();
 
-[https://www.geeksforgeeks.org/java-io-pipedinputstream-class-java/](https://www.geeksforgeeks.org/java-io-pipedinputstream-class-java/)
+      // Connect the input stream to the output stream
+      inputStream.connect(outputStream);
+
+      // Create a producer thread that writes data to the output stream
+      Thread producerThread = new Thread(() -> {
+        try {
+          String message = "Hello from the producer!";
+          outputStream.write(message.getBytes());
+          outputStream.close(); // Signal that we're done writing
+        } catch (IOException e) {
+          e.printStackTrace();
+        }
+      });
+
+      // Create a consumer thread that reads data from the input stream
+      Thread consumerThread = new Thread(() -> {
+        try {
+          int data;
+          while ((data = inputStream.read()) != -1) {
+            System.out.print((char) data);
+          }
+          inputStream.close(); // Signal that we're done reading
+        } catch (IOException e) {
+          e.printStackTrace();
+        }
+      });
+
+      // Start both threads
+      producerThread.start();
+      consumerThread.start();
+
+      // Wait for both threads to finish
+      producerThread.join();
+      consumerThread.join();
+    } catch (IOException | InterruptedException e) {
+      e.printStackTrace();
+    }
+```
 
 
 # Filter Streams
