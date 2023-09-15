@@ -172,9 +172,9 @@ public final void writeObject(Object obj) throws IOException;
 * File attributes, checking file permissions, and file path manipulation.
 
 # Random Access Files
-* All the I/O streams covered so far are one-way streams. That is, they are either read-only input stream or write-only output stream. Furthermore, they are all sequential-access (or serial) streams, meant for reading and writing data sequentially. Nonetheless, it is sometimes necessary to read a file record directly as well as modifying existing records or inserting new records. The class RandomAccessFile provides supports for non-sequential, direct (or random) access to a disk file. RandomAccessFile is a two-way stream, supporting both input and output operations in the same stream.
+* All the I/O streams covered so far are one-way streams. That is, they are either read-only input streams or write-only output streams. Furthermore, they are all sequential-access (or serial) streams, meant for reading and writing data sequentially. Nonetheless, it is sometimes necessary to read a file record directly as well as modify existing records or insert new records. The class RandomAccessFile provides support for non-sequential, direct (or random) access to a disk file. RandomAccessFile is a two-way stream, supporting both input and output operations in the same stream.
 
-* RandomAccessFile can be treated as a huge byte array. You can use a file pointer (of type long), similar to array index, to access individual byte or group of bytes in primitive types (such as int and double). The file pointer is located at 0 when the file is opened. It advances automatically for every read and write operation by the number of bytes processed.
+* RandomAccessFile can be treated as a huge byte array. You can use a file pointer (of type long), similar to an array index, to access individual byte or group of bytes in primitive types (such as int and double). The file pointer is located at 0 when the file is opened. It advances automatically for every read and write operation by the number of bytes processed.
 
 ![https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_RandomAccessFile.png](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_RandomAccessFile.png)
 
