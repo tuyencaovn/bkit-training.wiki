@@ -98,6 +98,20 @@ The I/O streams are often layered or chained with other I/O streams, for purpose
 
 ![https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png)
 
+```java
+String filePath = "sample.txt";
+try (FileReader fileReader = new FileReader(filePath);
+    BufferedReader bufferedReader = new BufferedReader(fileReader)) {
+
+    String line;
+    while ((line = bufferedReader.readLine()) != null) {
+        System.out.println(line);
+    }
+} catch (IOException e) {
+    e.printStackTrace();
+}    
+```
+
 # Exception Handling in IO
 
 * IOException: This is a generic exception that is thrown when an IO operation fails for some reason. It's often the parent class of more specific IO-related exceptions.
