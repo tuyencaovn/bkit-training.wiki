@@ -24,7 +24,9 @@ Stream I/O operations involve three steps:
 
 # Data Streams
 
-Working with primitive data types using DataInputStream and DataOutputStream.
+Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes.
+
+DataInputStream and DataOutputStream.
 
 [https://www.geeksforgeeks.org/java-io-datainputstream-class-java-set-1/](https://www.geeksforgeeks.org/java-io-datainputstream-class-java-set-1/)
 
