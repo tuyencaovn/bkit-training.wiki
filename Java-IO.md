@@ -62,10 +62,6 @@ public final String readUTF() throws IOException;
 public final int skipBytes(int n)  // Skip a number of bytes
 ```
 
-[https://www.geeksforgeeks.org/java-io-datainputstream-class-java-set-1/](https://www.geeksforgeeks.org/java-io-datainputstream-class-java-set-1/)
-
-[https://www.geeksforgeeks.org/dataoutputstream-in-java/](https://www.geeksforgeeks.org/dataoutputstream-in-java/)
-
 # Object Serialization
 
 * Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes. Object streams (ObjectInputStream and ObjectOutputStream) go one step further to allow you to read and write entire objects (such as Date, ArrayList or any custom objects).
