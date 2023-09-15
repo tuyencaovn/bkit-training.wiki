@@ -183,6 +183,40 @@ try {
   }
 ```
 
+```java
+try {
+    // Create an input stream to read data
+    InputStream inputStream = new FileInputStream("input.txt");
+
+    // Wrap the input stream with a FilterInputStream for filtering
+    FilterInputStream filterInputStream = new FilterInputStream(inputStream) {
+        @Override
+        public int read() throws IOException {
+            int data;
+            while ((data = super.read()) != -1) {
+                if (Character.isAlphabetic(data)) {
+                    return data;
+                }
+            }
+            return -1; // End of stream
+        }
+    };
+
+    // Read and print the filtered data
+    int data;
+    while ((data = filterInputStream.read()) != -1) {
+        System.out.print((char) data);
+    }
+
+    // Close the streams
+    filterInputStream.close();
+    inputStream.close();
+
+} catch (IOException e) {
+    e.printStackTrace();
+}
+```
+
 # Object Serialization
 
 * Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes. Object streams (ObjectInputStream and ObjectOutputStream) go one step further to allow you to read and write entire objects (such as Date, ArrayList or any custom objects).
