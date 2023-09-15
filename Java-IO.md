@@ -1,6 +1,6 @@
 
 # Streams
-In Java standard I/O, inputs and outputs are handled by the so-called streams. A stream is a sequential and contiguous one-way flow of data
+In Java standard I/O, inputs, and outputs are handled by the so-called streams. A stream is a sequential and contiguous one-way flow of data
 
 Stream I/O operations
 * Open an input/output stream associated with a physical device (e.g., file, network, console/keyboard), by constructing an appropriate I/O stream instance.
