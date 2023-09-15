@@ -298,7 +298,47 @@ public long length() throws IOException;
 // Returns the length of this file.
 ```
 
+```java
+try {
+    // Create or open a random access file for read and write
+    RandomAccessFile file = new RandomAccessFile("records.dat", "rw");
 
+    // Write records to the file
+    writeRecord(file, 1, "John Doe");
+
+    // Read and display a specific record
+    String record2 = readRecord(file, 2);
+    System.out.println("Record 2: " + record2);
+    // Close the file
+    file.close();
+} catch (IOException e) {
+    e.printStackTrace();
+}
+
+private static void writeRecord(RandomAccessFile file, int recordNumber, String data) throws IOException {
+    // Calculate the position to write the record
+    long position = (recordNumber - 1) * RECORD_SIZE;
+
+    // Move the file pointer to the appropriate position
+    file.seek(position);
+
+    // Pad the data to ensure it's of fixed size
+    StringBuilder paddedData = new StringBuilder(data);
+    while (paddedData.length() < RECORD_SIZE) {
+        paddedData.append(" ");
+    }
+
+    // Write the padded data to the file
+    file.writeUTF(paddedData.toString());
+}
+
+private static String readRecord(RandomAccessFile file, int recordNumber) throws IOException {
+    long position = (recordNumber - 1) * RECORD_SIZE;
+    file.seek(position);
+    String data = file.readUTF().trim();
+    return data;
+}
+```
 
 # Console IO
 * It is used to read from and write to the console, if one exists.
