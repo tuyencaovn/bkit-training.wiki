@@ -96,6 +96,8 @@ How to chain multiple stream classes to achieve desired data processing.
 
 * Understanding character encoding and how Java handles it.
 
+[https://www3.ntu.edu.sg/home/ehchua/programming/java/DataRepresentation.html#charencoding](https://www3.ntu.edu.sg/home/ehchua/programming/java/DataRepresentation.html#charencoding)
+
 * InputStreamReader and OutputStreamWriter.
 
 https://www.geeksforgeeks.org/inputstreamreader-class-in-java/
