@@ -162,6 +162,7 @@ public final void writeObject(Object obj) throws IOException;
 * Delete a File
 
 ## File Class Methods
+![https://github.com/tuyencaovn/bkit-training/blob/master/SCR-20230915-ho1.png](https://github.com/tuyencaovn/bkit-training/blob/master/SCR-20230915-ho1.png)
 
 * File class and its methods for file and directory handling.
 
