@@ -1,5 +1,11 @@
 
 # Streams
+In Java standard I/O, inputs and outputs are handled by the so-called streams. A stream is a sequential and contiguous one-way flow of data
+
+Stream I/O operations involve three steps:
+* Open an input/output stream associated with a physical device (e.g., file, network, console/keyboard), by constructing an appropriate I/O stream instance.
+* Read from the opened input stream until "end-of-stream" encountered, or write to the opened output stream (and optionally flush the buffered output).
+* Close the input/output stream.
 ![IO Stream](https://media.geeksforgeeks.org/wp-content/uploads/20191127121553/Java-stream-classification-filetype2.png)
 * Byte Streams – Java byte streams are the ones that are used to implement the input and output of 8-bit bytes
 > InputStream, OutputStream.
