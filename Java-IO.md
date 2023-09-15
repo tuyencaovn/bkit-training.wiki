@@ -16,7 +16,7 @@ Stream I/O operations involve three steps:
 
 > FileReader, FileWriter, BufferedReader, BufferedWriter.
 
-# Buffering
+# Buffering -> Pending
 
 * How buffering improves IO performance.
 
@@ -74,7 +74,7 @@ public final void writeObject(Object obj) throws IOException;
 
 * Object that requires to be serialized must implement java.io.Serializable or java.io.Externalizable interface. Serializable interface is an empty interface (or tagged interface) with nothing declared. Its purpose is simply to declare that particular object is serializable.
 
-# File Handling: Pending
+# File Handling -> Pending
 
 * File class and its methods for file and directory handling.
 
@@ -239,7 +239,7 @@ public class GZIPDecompressionExample {
 }
 ```
 
-# Charsets and Encoding
+# Charsets and Encoding -> Pending
 
 * Understanding character encoding and how Java handles it.
 
