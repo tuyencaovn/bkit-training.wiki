@@ -161,7 +161,7 @@ public final void writeObject(Object obj) throws IOException;
 * Write to a File
 * Delete a File
 
-## Java File Class Methods
+## File Class Methods
 
 * File class and its methods for file and directory handling.
 
