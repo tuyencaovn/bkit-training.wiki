@@ -192,7 +192,7 @@ try (FileInputStream fis = new FileInputStream(filePath);
 
 * IOException: This is a generic exception that is thrown when an IO operation fails for some reason. It's often the parent class of more specific IO-related exceptions.
 * FileNotFoundException: Thrown when an attempt to open a file or a resource fails because the specified file/resource does not exist.
-* EOFException: Stands for "End of File Exception" and is thrown when an attempt to read beyond the end of a file is made.
+* EOFException: This stands for "End of File Exception" and is thrown when an attempt to read beyond the end of a file is made.
 * FileAlreadyExistsException: Thrown when you try to create a file, but a file with the same name already exists.
 
 * Handling IOException, FileNotFoundException, and other IO-related exceptions.
