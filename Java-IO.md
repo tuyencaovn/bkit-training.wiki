@@ -34,9 +34,24 @@ try (FileInputStream fis = new FileInputStream(filePath);
 ```
 
 
-# Buffering -> Pending
+# Buffering
+Buffering is a technique used to improve I/O (Input/Output) performance
 
-* How buffering improves IO performance.
+* **Reducing the Number of System Calls:** 
+
+Reading or writing data from/to external sources often involves interacting with the operating system, which can be relatively slow. Buffering helps reduce the number of system calls by reading or writing data in larger chunks (buffers) rather than one byte at a time. This reduces the overhead associated with system calls and context switching between the program and the operating system.
+* **Minimizing Disk Access:**
+
+When working with files on disk, reading or writing data in small, non-buffered portions can lead to frequent disk accesses. Disk access is one of the slowest operations in computing. Buffering allows data to be read from or written to the disk in larger, more efficient blocks, reducing the number of times the program needs to access the disk.
+
+* **Smoother Network Communication:**
+
+In network communication, buffering can smooth out data transmission. Rather than sending each byte individually, data can be accumulated in a buffer and sent as a larger packet, reducing the overhead associated with packet headers and improving network efficiency.
+
+* **Optimizing CPU and Memory Usage**
+
+Buffering can also help optimize CPU and memory usage. By reading or writing data in larger chunks, the program can reduce the frequency of CPU-intensive I/O operations, allowing the CPU to perform other tasks while waiting for I/O operations to complete.
+
 
 * BufferedReader and BufferedWriter.
 
