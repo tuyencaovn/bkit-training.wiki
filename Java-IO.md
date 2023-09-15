@@ -133,15 +133,56 @@ try {
 ```
 
 
-# Filter Streams -> Pending
+# Filter Streams
+The primary purpose of filter streams is to facilitate data transformation and extraction based on specific criteria or conditions. Here are some common purposes and use cases for filter streams:
 
-* Purpose and use cases for filter streams.
+* Data Transformation
+* Data Filtering
+* Data Validation
+* Data Aggregation
+* Data Cleaning
+* Event Processing
+* Security and Access Control
+* Real-time Data Processing
+* Content Filtering
+* Search and Information Retrieval
+* Monitoring and Logging
+* Data Compression
 
-* FilterInputStream and FilterOutputStream.
+```java
+try {
+      // Create a FileOutputStream to write data to a file
+      FileOutputStream fileOutputStream = new FileOutputStream("output.txt");
 
-[https://www.geeksforgeeks.org/java-io-filterinputstream-class-in-java/](https://www.geeksforgeeks.org/java-io-filterinputstream-class-in-java/)
+      // Wrap the FileOutputStream with a FilterOutputStream for transformation
+      FilterOutputStream filterOutputStream = new FilterOutputStream(fileOutputStream) {
+          @Override
+          public void write(int b) throws IOException {
+              // Transform the byte before writing (e.g., convert to uppercase)
+              if (Character.isLowerCase(b)) {
+                  b = Character.toUpperCase(b);
+              }
+              super.write(b);
+          }
+      };
 
-[https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/](https://www.geeksforgeeks.org/java-io-filteroutputstream-class-java/)
+      // Create a PrintWriter for convenience
+      PrintWriter writer = new PrintWriter(new OutputStreamWriter(filterOutputStream));
+
+      // Write data to the transformed output stream
+      writer.println("This is a simple data transformation example.");
+      writer.close();
+
+      // Close the underlying streams
+      filterOutputStream.close();
+      fileOutputStream.close();
+
+      System.out.println("Data transformation and writing completed.");
+  } catch (IOException e) {
+      e.printStackTrace();
+  }
+```
+
 # Object Serialization
 
 * Data streams (DataInputStream and DataOutputStream) allow you to read and write primitive data (such as int, double) and String, rather than individual bytes. Object streams (ObjectInputStream and ObjectOutputStream) go one step further to allow you to read and write entire objects (such as Date, ArrayList or any custom objects).
