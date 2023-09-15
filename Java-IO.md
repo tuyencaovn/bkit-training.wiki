@@ -154,7 +154,12 @@ public final void writeObject(Object obj) throws IOException;
 
 * Object that requires to be serialized must implement java.io.Serializable or java.io.Externalizable interface. Serializable interface is an empty interface (or tagged interface) with nothing declared. Its purpose is simply to declare that particular object is serializable.
 
-# File Handling -> Pending
+# File Handling
+File operations in Java:
+* Create a File
+* Read from a File
+* Write to a File
+* Delete a File
 
 * File class and its methods for file and directory handling.
 
