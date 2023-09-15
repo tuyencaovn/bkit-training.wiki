@@ -124,10 +124,41 @@ try (FileInputStream fis = new FileInputStream(filePath);
 * Importance of closing streams and the try-with-resources statement.
 
 # Compression
+The classes ZipInputStream and ZipOutputStream (in package java.util) support reading and writing of compressed data in ZIP format. The classes GZIPInputStream and GZIPOutputStream (in package java.util) support reading and writing of compressed data in GZIP format.
 
-* Using IO streams to compress and decompress data.
+```java
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.util.zip.GZIPInputStream;
 
-* Working with GZIPInputStream and GZIPOutputStream.
+public class GZIPDecompressionExample {
+    public static void main(String[] args) {
+        String compressedFile = "compressed.gz"; // Replace with the path to your compressed file
+        String decompressedFile = "decompressed.txt"; // Replace with the path where you want to save the decompressed file
+        
+        try {
+            FileInputStream fileInputStream = new FileInputStream(compressedFile);
+            GZIPInputStream gzipInputStream = new GZIPInputStream(fileInputStream);
+            FileOutputStream fileOutputStream = new FileOutputStream(decompressedFile);
+            
+            byte[] buffer = new byte[1024];
+            int bytesRead;
+            
+            while ((bytesRead = gzipInputStream.read(buffer)) != -1) {
+                fileOutputStream.write(buffer, 0, bytesRead);
+            }
+            
+            gzipInputStream.close();
+            fileOutputStream.close();
+            
+            System.out.println("File decompressed successfully.");
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}
+```
 
 # Charsets and Encoding
 
