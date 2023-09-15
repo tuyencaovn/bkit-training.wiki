@@ -99,12 +99,12 @@ The I/O streams are often layered or chained with other I/O streams, for purpose
 ![https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/IO_LayeredInput.png)
 
 ```java
-String filePath = "sample.txt";
-try (FileReader fileReader = new FileReader(filePath);
-    BufferedReader bufferedReader = new BufferedReader(fileReader)) {
+try (FileInputStream fis = new FileInputStream(filePath);
+        InputStreamReader isr = new InputStreamReader(fis, StandardCharsets.UTF_8);
+        BufferedReader reader = new BufferedReader(isr)) {
 
     String line;
-    while ((line = bufferedReader.readLine()) != null) {
+    while ((line = reader.readLine()) != null) {
         System.out.println(line);
     }
 } catch (IOException e) {
