@@ -46,7 +46,7 @@ Buffering is a technique used to improve I/O (Input/Output) performance
 
 * **Smoother Network Communication:**
 
-I> n network communication, buffering can smooth out data transmission. Rather than sending each byte individually, data can be accumulated in a buffer and sent as a larger packet, reducing the overhead associated with packet headers and improving network efficiency.
+> In network communication, buffering can smooth out data transmission. Rather than sending each byte individually, data can be accumulated in a buffer and sent as a larger packet, reducing the overhead associated with packet headers and improving network efficiency.
 
 * **Optimizing CPU and Memory Usage**
 
@@ -54,9 +54,8 @@ I> n network communication, buffering can smooth out data transmission. Rather t
 
 
 Some common classes and methods for buffering include:
-> BufferedReader and BufferedWriter
-
-> BufferedInputStream and BufferedOutputStream
+* BufferedReader and BufferedWriter
+* BufferedInputStream and BufferedOutputStream
 
 ```java
 try (BufferedReader reader = new BufferedReader(new FileReader("input.txt"));
