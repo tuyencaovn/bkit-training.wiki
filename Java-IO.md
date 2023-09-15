@@ -195,9 +195,7 @@ try (FileInputStream fis = new FileInputStream(filePath);
 * EOFException: This stands for "End of File Exception" and is thrown when an attempt to read beyond the end of a file is made.
 * FileAlreadyExistsException: Thrown when you try to create a file, but a file with the same name already exists.
 
-* Handling IOException, FileNotFoundException, and other IO-related exceptions.
-
-* Importance of closing streams and the try-with-resources statement.
+Importance of closing streams and the try-with-resources statement.
 
 # Compression
 The classes ZipInputStream and ZipOutputStream (in package java.util) support reading and writing of compressed data in ZIP format. The classes GZIPInputStream and GZIPOutputStream (in package java.util) support reading and writing of compressed data in GZIP format.
