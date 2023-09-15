@@ -244,13 +244,25 @@ public InputStreamReader(InputStream in, String charsetName) throws UnsupportedE
 public InputStreamReader(InputStream in, Charset cs)
 ```
 
-* Understanding character encoding and how Java handles it.
+```java
+public static void main(String[] args) {
+        String content = "Hello, World! 你好, 世界!";
+        String filePath = "output.txt";
+        String charsetName = "UTF-8"; // Specify the character encoding
 
-[https://www3.ntu.edu.sg/home/ehchua/programming/java/DataRepresentation.html#charencoding](https://www3.ntu.edu.sg/home/ehchua/programming/java/DataRepresentation.html#charencoding)
+        try (FileOutputStream fileOutputStream = new FileOutputStream(filePath);
+             OutputStreamWriter outputStreamWriter = new OutputStreamWriter(fileOutputStream, StandardCharsets.UTF_8)) {
 
-* InputStreamReader and OutputStreamWriter.
+            // Writing characters to the file
+            outputStreamWriter.write(content);
 
-https://www.geeksforgeeks.org/inputstreamreader-class-in-java/
+            System.out.println("File written successfully.");
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}
+```
 
 # Performance Tips
 Best practices for IO operations.
