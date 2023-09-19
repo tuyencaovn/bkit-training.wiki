@@ -15,6 +15,12 @@
 
 # Creating and Managing Threads
 
+* Threads can be created by using two mechanisms : 
+
+- Extending the Thread class 
+
+- Implementing the Runnable Interface
+
 * Thread class and Runnable interface.
 
 * Starting threads using the start() method.
