@@ -42,10 +42,15 @@
 * Deadlocks: Causes and solutions.
 
 # Inter-thread Communication
+Inter-thread communication in Java is a mechanism in which a thread is paused running in its critical section and another thread is allowed to enter (or lock) in the same critical section to be executed.
 
-* wait(), notify(), and notifyAll() methods.
 
-* The importance of call sequences.
+* **wait():** It tells the calling thread to give up the lock and go to sleep until some other thread enters the same monitor and calls notify().
+* **notify():** It wakes up one single thread called wait() on the same object. It should be noted that calling notify() does not give up a lock on a resource.
+* **notifyAll():** It wakes up all the threads called wait() on the same object.
+
+![https://media.geeksforgeeks.org/wp-content/uploads/20211216134207/imagereedit3.jpg](https://media.geeksforgeeks.org/wp-content/uploads/20211216134207/imagereedit3.jpg)
+
 
 # Thread-local Variables
 
