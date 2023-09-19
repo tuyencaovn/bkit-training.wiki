@@ -5,6 +5,15 @@
 * Advantages and use cases of multithreading.
 
 # Thread Lifecycle
+![https://media.geeksforgeeks.org/wp-content/uploads/20230620182419/Lifecycle-and-States-of-a-Thread-in-Java-768.png](https://media.geeksforgeeks.org/wp-content/uploads/20230620182419/Lifecycle-and-States-of-a-Thread-in-Java-768.png)
+
+
+* New State
+* Runnable State
+* Blocked State
+* Waiting State
+* Timed Waiting State
+* Terminated State
 
 * Different states: New, Runnable, Running, Blocked, Waiting, and Terminated.
 
