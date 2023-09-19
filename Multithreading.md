@@ -69,6 +69,17 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 * **notify():** It wakes up one single thread called wait() on the same object. It should be noted that calling notify() does not give up a lock on a resource.
 * **notifyAll():** It wakes up all the threads called wait() on the same object.
 
+* Thread synchronization types:
+
+1. Mutual Exclusive
+> Synchronized method.
+
+> Synchronized block.
+
+> Static synchronization.
+
+1. Cooperation (Inter-thread communication in Java)
+
 ![https://media.geeksforgeeks.org/wp-content/uploads/20211216134207/imagereedit3.jpg](https://media.geeksforgeeks.org/wp-content/uploads/20211216134207/imagereedit3.jpg)
 
 
