@@ -17,9 +17,9 @@
 
 * Threads can be created by using two mechanisms : 
 
-- Extending the Thread class 
+> - Extending the Thread class 
 
-- Implementing the Runnable Interface
+> - Implementing the Runnable Interface
 
 * Thread class and Runnable interface.
 
