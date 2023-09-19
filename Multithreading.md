@@ -35,11 +35,29 @@
 
 # Synchronization
 
-* Need for synchronization in multithreaded applications.
+* **Why use Java Synchronization?**
 
-* synchronized keyword and synchronized blocks.
+Java Synchronization is used to make sure by some synchronization method that only one thread can access the resource at a given point in time. 
 
-* Deadlocks: Causes and solutions.
+* Java Synchronized Blocks
+```java
+// Only one thread can execute at a time. 
+// sync_object is a reference to an object
+// whose lock associates with the monitor. 
+// The code is said to be synchronized on
+// the monitor object
+synchronized(sync_object)
+{
+   // Access shared variables and other
+   // shared resources
+}
+```
+
+* Types of Synchronization
+
+> Process Synchronization in Java
+
+> Thread Synchronization in Java
 
 # Inter-thread Communication
 Inter-thread communication in Java is a mechanism in which a thread is paused running in its critical section and another thread is allowed to enter (or lock) in the same critical section to be executed.
