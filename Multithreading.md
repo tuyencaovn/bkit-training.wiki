@@ -78,7 +78,7 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 > Static synchronization.
 
-1. Cooperation (Inter-thread communication in Java)
+2. Cooperation (Inter-thread communication in Java)
 
 ![https://media.geeksforgeeks.org/wp-content/uploads/20211216134207/imagereedit3.jpg](https://media.geeksforgeeks.org/wp-content/uploads/20211216134207/imagereedit3.jpg)
 
