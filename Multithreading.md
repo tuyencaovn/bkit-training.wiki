@@ -35,7 +35,7 @@
 
 # Synchronization
 
-* **Why use Java Synchronization?**
+* Why use Java Synchronization?
 
 Java Synchronization is used to make sure by some synchronization method that only one thread can access the resource at a given point in time. 
 
@@ -58,6 +58,8 @@ synchronized(sync_object)
 > Process Synchronization in Java
 
 > Thread Synchronization in Java
+
+[https://www.geeksforgeeks.org/synchronization-in-java/](https://www.geeksforgeeks.org/synchronization-in-java/)
 
 # Inter-thread Communication
 Inter-thread communication in Java is a mechanism in which a thread is paused running in its critical section and another thread is allowed to enter (or lock) in the same critical section to be executed.
