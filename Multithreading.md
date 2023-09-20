@@ -29,7 +29,13 @@
 
 # Thread Priority
 
-* How to set and get thread priorities.
+* Priorities in threads is a concept where each thread is having a priority which in layman’s language one can say every object is having priority here which is represented by numbers ranging from 1 to 10. 
+
+> The default priority is set to 5 as expected.
+
+> Minimum priority is set to 1.
+
+> Maximum priority is set to 10.
 
 * Impact of priorities on thread scheduling.
 
