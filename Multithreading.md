@@ -95,7 +95,7 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 # Thread Pools
 
-[https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png](https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png)
+![https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png](https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png)
 
 * Risks in using Thread Pools
 > Deadlock : While deadlock can occur in any multi-threaded program, thread pools introduce another case of deadlock, one in which all the executing threads are waiting for the results from the blocked threads waiting in the queue due to the unavailability of threads for execution.
