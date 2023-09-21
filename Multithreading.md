@@ -119,12 +119,13 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 * Difference between user threads and daemon threads.
 
-* Use cases for daemon threads.
-
 * Daemon vs. User Threads
 > Priority: When only daemon threads remain in a process, the JVM exits. This makes sense because when only daemon threads are running, there is no need for a daemon thread to provide a service to another thread.
 
 > Usage: Daemon threads are primarily used to provide background support to user threads. They handle tasks that support the main execution without interfering with the user’s operations.
+
+* Use cases for daemon threads: Garbage Collection (GC), File Cleanup, ...
+
 
 
 # Thread Group and UncaughtExceptionHandler
