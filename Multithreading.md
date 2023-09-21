@@ -87,13 +87,13 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 ![https://media.geeksforgeeks.org/wp-content/uploads/20211216134207/imagereedit3.jpg](https://media.geeksforgeeks.org/wp-content/uploads/20211216134207/imagereedit3.jpg)
 
 
-# Thread-local Variables
+# Thread-local Variables - pending
 
 * ThreadLocal class and its significance.
 
 * Scenarios where thread-local variables can be useful.
 
-# Thread Pools
+# Thread Pools - pending
 
 * Advantages of using thread pools over individual threads.
 
@@ -101,7 +101,7 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 * Different thread pool types: Cached, Fixed, Scheduled, and Work-stealing.
 
-# Concurrency Utilities
+# Concurrency Utilities - pending
 
 * Locks: ReentrantLock, ReadWriteLock.
 
@@ -109,7 +109,7 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 * Concurrent collections: CopyOnWriteArrayList, ConcurrentHashMap, etc.
 
-# Thread Safety and Immutable Classes
+# Thread Safety and Immutable Classes - pending
 
 * Understanding immutability and its importance in thread safety.
 
@@ -146,7 +146,7 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 > The java.lang.ThreadGroup.uncaughtException() method is called by the Java Virtual Machine when a thread in this thread group stops because of an uncaught exception, and the thread does not have a specific Thread.UncaughtExceptionHandler installed.
 
 
-# Modern Concurrency with Java
+# Modern Concurrency with Java - pending
 
 * Java's Fork/Join framework.
 
@@ -154,29 +154,29 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 * The Parallel Streams API.
 
-# Thread Dump Analysis
+# Thread Dump Analysis - pending
 
 * How to take and analyze thread dumps.
 
 * Identifying and resolving common issues like deadlocks and resource contention.
 
-# Performance and Profiling
+# Performance and Profiling - pending
 
 * Tools for profiling multithreaded applications.
 
 * Best practices and common pitfalls.
 
-# Challenges in Multithreading
+# Challenges in Multithreading - pending
 
 * Race conditions, memory visibility issues, and atomic operations.
 
 * The volatile keyword and Atomic classes.
 
-# Modern Multithreading Libraries
+# Modern Multithreading Libraries - pending
 
 * Introduction to libraries/frameworks like Quasar, Akka, and RxJava.
 
-# Advanced Topics
+# Advanced Topics - pending
 
 * Green threads vs. native threads.
 
