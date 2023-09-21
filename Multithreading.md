@@ -122,10 +122,15 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 * Use cases for daemon threads.
 
 # Thread Group and UncaughtExceptionHandler
+* ThreadGroup creates a group of threads. It offers a convenient way to manage groups of threads as a unit. This is particularly valuable in situation in which you want to suspend and resume a number of related threads.
 
-* Organizing threads into thread groups.
+> The thread group form a tree in which every thread group except the initial thread group has a parent.
 
-* Handling uncaught exceptions in threads.
+> A thread is allowed to access information about its own thread group but not to access information about its thread group’s parent thread group or any other thread group.
+
+* Handling uncaught exceptions in threads
+> The java.lang.ThreadGroup.uncaughtException() method is called by the Java Virtual Machine when a thread in this thread group stops because of an uncaught exception, and the thread does not have a specific Thread.UncaughtExceptionHandler installed.
+
 
 # Modern Concurrency with Java
 
