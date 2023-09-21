@@ -117,6 +117,13 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 # Daemon Threads
 
+* Properties of Java Daemon Thread
+> No Preventing JVM Exit: Daemon threads cannot prevent the JVM from exiting when all user threads finish their execution. If all user threads complete their tasks, the JVM terminates itself, regardless of whether any daemon threads are running.
+
+> Automatic Termination: If the JVM detects a running daemon thread, it terminates the thread and subsequently shuts it down. The JVM does not check if the daemon thread is actively running; it terminates it regardless.
+
+> Low Priority: Daemon threads have the lowest priority among all threads in Java.
+
 * Difference between user threads and daemon threads.
 
 * Daemon vs. User Threads
