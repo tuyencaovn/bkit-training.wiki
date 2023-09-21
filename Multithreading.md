@@ -93,11 +93,16 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 * Scenarios where thread-local variables can be useful.
 
-# Thread Pools - pending
+# Thread Pools
 
-* Advantages of using thread pools over individual threads.
+[https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png](https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png)
 
-* Executor framework: Executor, Executors, ExecutorService, and ScheduledExecutorService.
+* Risks in using Thread Pools
+> Deadlock : While deadlock can occur in any multi-threaded program, thread pools introduce another case of deadlock, one in which all the executing threads are waiting for the results from the blocked threads waiting in the queue due to the unavailability of threads for execution.
+
+> Thread Leakage :Thread Leakage occurs if a thread is removed from the pool to execute a task but not returned to it when the task completed. As an example, if the thread throws an exception and pool class does not catch this exception, then the thread will simply exit, reducing the size of the thread pool by one. If this repeats many times, then the pool would eventually become empty and no threads would be available to execute other requests.
+
+> Resource Thrashing :If the thread pool size is very large then time is wasted in context switching between threads. Having more threads than the optimal number may cause starvation problem leading to resource thrashing as explained.
 
 * Different thread pool types: Cached, Fixed, Scheduled, and Work-stealing.
 
