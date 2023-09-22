@@ -18,10 +18,6 @@
 
 > TERMINATED – has completed its execution
 
-* Different states: New, Runnable, Running, Blocked, Waiting, and Terminated.
-
-* State transitions and triggers.
-
 # Creating and Managing Threads
 
 * Threads can be created by using two mechanisms : 
