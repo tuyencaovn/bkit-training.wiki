@@ -46,7 +46,6 @@
 
 > If we are using thread priority for thread scheduling then we should always keep in mind that the underlying platform should provide support for scheduling based on thread priority.
 
-* Impact of priorities on thread scheduling.
 
 # Daemon Threads
 
