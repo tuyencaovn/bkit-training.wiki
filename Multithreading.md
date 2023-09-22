@@ -113,7 +113,7 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 * Concurrent collections: CopyOnWriteArrayList, ConcurrentHashMap, etc.
 
-# Thread Safety and Immutable Classes - pending
+# Thread Safety and Immutable Classes
 [https://www.baeldung.com/java-thread-safety](https://www.baeldung.com/java-thread-safety)
 * Understanding immutability and its importance in thread safety.
 
@@ -136,7 +136,6 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 > Usage: Daemon threads are primarily used to provide background support to user threads. They handle tasks that support the main execution without interfering with the user’s operations.
 
 * Use cases for daemon threads: Garbage Collection (GC), File Cleanup, ...
-
 
 
 # Thread Group and UncaughtExceptionHandler
