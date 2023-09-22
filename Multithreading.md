@@ -48,6 +48,35 @@
 
 * Impact of priorities on thread scheduling.
 
+# Daemon Threads
+
+* Properties of Java Daemon Thread
+> No Preventing JVM Exit: Daemon threads cannot prevent the JVM from exiting when all user threads finish their execution. If all user threads complete their tasks, the JVM terminates itself, regardless of whether any daemon threads are running.
+
+> Automatic Termination: If the JVM detects a running daemon thread, it terminates the thread and subsequently shuts it down. The JVM does not check if the daemon thread is actively running; it terminates it regardless.
+
+> Low Priority: Daemon threads have the lowest priority among all threads in Java.
+
+* Difference between user threads and daemon threads.
+
+* Daemon vs. User Threads
+> Priority: When only daemon threads remain in a process, the JVM exits. This makes sense because when only daemon threads are running, there is no need for a daemon thread to provide a service to another thread.
+
+> Usage: Daemon threads are primarily used to provide background support to user threads. They handle tasks that support the main execution without interfering with the user’s operations.
+
+* Use cases for daemon threads: Garbage Collection (GC), File Cleanup, ...
+
+
+# Thread Group and UncaughtExceptionHandler
+* ThreadGroup creates a group of threads. It offers a convenient way to manage groups of threads as a unit. This is particularly valuable in situation in which you want to suspend and resume a number of related threads.
+
+> The thread group form a tree in which every thread group except the initial thread group has a parent.
+
+> A thread is allowed to access information about its own thread group but not to access information about its thread group’s parent thread group or any other thread group.
+
+* Handling uncaught exceptions in threads
+> The java.lang.ThreadGroup.uncaughtException() method is called by the Java Virtual Machine when a thread in this thread group stops because of an uncaught exception, and the thread does not have a specific Thread.UncaughtExceptionHandler installed.
+
 # Synchronization
 
 * Why use Java Synchronization?
@@ -111,32 +140,4 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 * Strategies for creating immutable classes.
 
-# Daemon Threads
-
-* Properties of Java Daemon Thread
-> No Preventing JVM Exit: Daemon threads cannot prevent the JVM from exiting when all user threads finish their execution. If all user threads complete their tasks, the JVM terminates itself, regardless of whether any daemon threads are running.
-
-> Automatic Termination: If the JVM detects a running daemon thread, it terminates the thread and subsequently shuts it down. The JVM does not check if the daemon thread is actively running; it terminates it regardless.
-
-> Low Priority: Daemon threads have the lowest priority among all threads in Java.
-
-* Difference between user threads and daemon threads.
-
-* Daemon vs. User Threads
-> Priority: When only daemon threads remain in a process, the JVM exits. This makes sense because when only daemon threads are running, there is no need for a daemon thread to provide a service to another thread.
-
-> Usage: Daemon threads are primarily used to provide background support to user threads. They handle tasks that support the main execution without interfering with the user’s operations.
-
-* Use cases for daemon threads: Garbage Collection (GC), File Cleanup, ...
-
-
-# Thread Group and UncaughtExceptionHandler
-* ThreadGroup creates a group of threads. It offers a convenient way to manage groups of threads as a unit. This is particularly valuable in situation in which you want to suspend and resume a number of related threads.
-
-> The thread group form a tree in which every thread group except the initial thread group has a parent.
-
-> A thread is allowed to access information about its own thread group but not to access information about its thread group’s parent thread group or any other thread group.
-
-* Handling uncaught exceptions in threads
-> The java.lang.ThreadGroup.uncaughtException() method is called by the Java Virtual Machine when a thread in this thread group stops because of an uncaught exception, and the thread does not have a specific Thread.UncaughtExceptionHandler installed.
 
