@@ -4,10 +4,19 @@
 
 * Advantages and use cases of multithreading.
 
-# Thread Lifecycle
-![https://media.geeksforgeeks.org/wp-content/uploads/20230620182419/Lifecycle-and-States-of-a-Thread-in-Java-768.png](https://media.geeksforgeeks.org/wp-content/uploads/20230620182419/Lifecycle-and-States-of-a-Thread-in-Java-768.png)
+# Thread Lifecycle![https://www.baeldung.com/wp-content/uploads/2018/02/Life_cycle_of_a_Thread_in_Java.jpg](https://www.baeldung.com/wp-content/uploads/2018/02/Life_cycle_of_a_Thread_in_Java.jpg)
 
-> New, Runnable, Blocked, Waiting, Timed Waiting, Terminated
+> NEW – a newly created thread that has not yet started the execution
+
+> RUNNABLE – either running or ready for execution but it’s waiting for resource allocation
+
+> BLOCKED – waiting to acquire a monitor lock to enter or re-enter a synchronized block/method
+
+> WAITING – waiting for some other thread to perform a particular action without any time limit
+
+> TIMED_WAITING – waiting for some other thread to perform a specific action for a specified period
+
+> TERMINATED – has completed its execution
 
 * Different states: New, Runnable, Running, Blocked, Waiting, and Terminated.
 
