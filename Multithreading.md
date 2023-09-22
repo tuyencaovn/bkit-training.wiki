@@ -88,7 +88,6 @@
 
 > Resource Thrashing :If the thread pool size is very large then time is wasted in context switching between threads. Having more threads than the optimal number may cause starvation problem leading to resource thrashing as explained.
 
-* Different thread pool types: Cached, Fixed, Scheduled, and Work-stealing.
 # Synchronization
 
 * Why use Java Synchronization?
