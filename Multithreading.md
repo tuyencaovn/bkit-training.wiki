@@ -110,14 +110,7 @@ synchronized(sync_object)
 
 * Thread synchronization types:
 
-1. Mutual Exclusive
-> Synchronized method.
-
-> Synchronized block.
-
-> Static synchronization.
-
-2. Cooperation (Inter-thread communication in Java)
+![https://rikkei.edu.vn/wp-content/uploads/2023/07/synchronized-trong-java-rikkei-academy.jpg](https://rikkei.edu.vn/wp-content/uploads/2023/07/synchronized-trong-java-rikkei-academy.jpg)
 
 [https://www.geeksforgeeks.org/synchronization-in-java/](https://www.geeksforgeeks.org/synchronization-in-java/)
 
