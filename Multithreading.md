@@ -49,6 +49,9 @@
 
 # Daemon Threads
 
+In Java, daemon threads are low-priority threads that run in the background to perform tasks such as garbage collection or provide services to user threads
+
+
 * Properties of Java Daemon Thread
 > No Preventing JVM Exit: Daemon threads cannot prevent the JVM from exiting when all user threads finish their execution. If all user threads complete their tasks, the JVM terminates itself, regardless of whether any daemon threads are running.
 
