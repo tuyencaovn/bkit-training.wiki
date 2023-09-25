@@ -54,6 +54,9 @@ In Java, daemon threads are low-priority threads that run in the background to p
 
 * Use cases for daemon threads: Garbage Collection (GC), File Cleanup, ...
 
+[https://www.geeksforgeeks.org/daemon-thread-java/](https://www.geeksforgeeks.org/daemon-thread-java/)
+
+
 # Thread Pools
 
 ![https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png](https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png)
@@ -64,6 +67,8 @@ In Java, daemon threads are low-priority threads that run in the background to p
 > Thread Leakage :Thread Leakage occurs if a thread is removed from the pool to execute a task but not returned to it when the task completed. As an example, if the thread throws an exception and pool class does not catch this exception, then the thread will simply exit, reducing the size of the thread pool by one. If this repeats many times, then the pool would eventually become empty and no threads would be available to execute other requests.
 
 > Resource Thrashing :If the thread pool size is very large then time is wasted in context switching between threads. Having more threads than the optimal number may cause starvation problem leading to resource thrashing as explained.
+
+
 
 # Synchronization
 
