@@ -66,18 +66,6 @@ In Java, daemon threads are low-priority threads that run in the background to p
 
 * Use cases for daemon threads: Garbage Collection (GC), File Cleanup, ...
 
-
-# Thread Group and UncaughtExceptionHandler
-* ThreadGroup creates a group of threads. It offers a convenient way to manage groups of threads as a unit. This is particularly valuable in situation in which you want to suspend and resume a number of related threads.
-
-> The thread group form a tree in which every thread group except the initial thread group has a parent.
-
-> A thread is allowed to access information about its own thread group but not to access information about its thread group’s parent thread group or any other thread group.
-
-* Handling uncaught exceptions in threads
-> The java.lang.ThreadGroup.uncaughtException() method is called by the Java Virtual Machine when a thread in this thread group stops because of an uncaught exception, and the thread does not have a specific Thread.UncaughtExceptionHandler installed.
-
-
 # Thread Pools
 
 ![https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png](https://images.viblo.asia/2d71e751-0beb-4c90-8140-b1eb6cfe7dfc.png)
