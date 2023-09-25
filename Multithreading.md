@@ -95,6 +95,8 @@ synchronized(sync_object)
 }
 ```
 
+* Monitor
+[https://www.baeldung.com/cs/monitor](https://www.baeldung.com/cs/monitor)
 
 [https://www.geeksforgeeks.org/synchronization-in-java/](https://www.geeksforgeeks.org/synchronization-in-java/)
 
