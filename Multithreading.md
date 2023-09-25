@@ -127,8 +127,4 @@ Inter-thread communication in Java is a mechanism in which a thread is paused ru
 
 # Thread Safety and Immutable Classes
 [https://www.baeldung.com/java-thread-safety](https://www.baeldung.com/java-thread-safety)
-* Understanding immutability and its importance in thread safety.
-
-* Strategies for creating immutable classes.
-
 
