@@ -56,8 +56,6 @@
 
 > Low Priority: Daemon threads have the lowest priority among all threads in Java.
 
-* Difference between user threads and daemon threads.
-
 * Daemon vs. User Threads
 > Priority: When only daemon threads remain in a process, the JVM exits. This makes sense because when only daemon threads are running, there is no need for a daemon thread to provide a service to another thread.
 
