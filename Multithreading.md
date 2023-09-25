@@ -33,6 +33,8 @@
 > If we are using thread priority for thread scheduling then we should always keep in mind that the underlying platform should provide support for scheduling based on thread priority.
 
 
+[https://www.geeksforgeeks.org/java-thread-priority-multithreading/](https://www.geeksforgeeks.org/java-thread-priority-multithreading/)
+
 # Daemon Threads
 
 In Java, daemon threads are low-priority threads that run in the background to perform tasks such as garbage collection or provide services to user threads
