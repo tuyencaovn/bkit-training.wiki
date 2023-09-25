@@ -95,6 +95,11 @@ In Java, daemon threads are low-priority threads that run in the background to p
 
 Java Synchronization is used to make sure by some synchronization method that only one thread can access the resource at a given point in time. 
 
+
+* Thread synchronization types:
+
+![https://rikkei.edu.vn/wp-content/uploads/2023/07/synchronized-trong-java-rikkei-academy.jpg](https://rikkei.edu.vn/wp-content/uploads/2023/07/synchronized-trong-java-rikkei-academy.jpg)
+
 * Java Synchronized Blocks
 ```java
 // Only one thread can execute at a time. 
@@ -109,9 +114,6 @@ synchronized(sync_object)
 }
 ```
 
-* Thread synchronization types:
-
-![https://rikkei.edu.vn/wp-content/uploads/2023/07/synchronized-trong-java-rikkei-academy.jpg](https://rikkei.edu.vn/wp-content/uploads/2023/07/synchronized-trong-java-rikkei-academy.jpg)
 
 [https://www.geeksforgeeks.org/synchronization-in-java/](https://www.geeksforgeeks.org/synchronization-in-java/)
 
