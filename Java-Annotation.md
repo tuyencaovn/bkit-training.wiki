@@ -84,6 +84,7 @@
   public class DocumentedAnnotation {}
   ```
   <img src="https://github.com/tuyencaovn/bkit-training/blob/master/doucment-annotaion.png" data-canonical-src="https://github.com/tuyencaovn/bkit-training/blob/master/doucment-annotaion.png" width="400" />
+
   * @Target
   * @Retention
  : annotation to say where in our program’s lifecycle our annotation applies.
