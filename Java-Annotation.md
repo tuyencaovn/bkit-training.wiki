@@ -73,6 +73,7 @@
   ...
   ```
   * @Documented
+  : by default, Java annotations are not shown in the documentation created using the Javadoc tool
   ```java
   @Documented
   @interface CustomAnnotation {
