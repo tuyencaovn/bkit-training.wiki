@@ -54,9 +54,14 @@
   ```
 * Meta Annotations
   * @Inherited
+: to make our annotation propagate from an annotated class to its subclasses.
   * @Documented
   * @Target
   * @Retention
+ : annotation to say where in our program’s lifecycle our annotation applies.
+    * RetentionPolicy.SOURCE – visible by neither the compiler nor the runtime
+    * RetentionPolicy.CLASS – visible by the compiler (defaults)
+    * RetentionPolicy.RUNTIME – visible by the compiler and the runtime
   * @Repeatable
 
 # Custom Annotations
