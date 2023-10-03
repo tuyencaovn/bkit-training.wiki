@@ -133,3 +133,5 @@
 
 4. [https://www.geeksforgeeks.org/annotations-in-java/](https://www.geeksforgeeks.org/annotations-in-java/)
 
+5. [https://riptutorial.com/java/example/19926/compile-time-processing-using-annotation-processor](https://riptutorial.com/java/example/19926/compile-time-processing-using-annotation-processor)
+
