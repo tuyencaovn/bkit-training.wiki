@@ -117,11 +117,11 @@
 > User-defined annotations can be used to annotate program elements, i.e. variables, constructors, methods, etc. These annotations can be applied just before the declaration of an element (constructor, method, classes, etc). 
 
 * Rules for custom annotations before implementing user-defined annotation:
-  1. AnnotationName is an interface.
-  2. The parameter should not be associated with method declarations and throws clause should not be used with method declaration.
-  3. Parameters will not have a null value but can have a default value.
-  4. Default value is optional.
-  5. The return type of method should be either primitive, enum, string, class name, or array of primitive, enum, string, or class name type.
+  *  AnnotationName is an interface.
+  *  The parameter should not be associated with method declarations and throws clause should not be used with method declaration.
+  *  Parameters will not have a null value but can have a default value.
+  *  Default value is optional.
+  *  The return type of method should be either primitive, enum, string, class name, or array of primitive, enum, string, or class name type.
 
 
 # Annotation Categories
