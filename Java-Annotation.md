@@ -83,7 +83,7 @@
   @CustomAnnotation("CA")
   public class DocumentedAnnotation {}
   ```
-  ![https://github.com/tuyencaovn/bkit-training/blob/master/doucment-annotaion.png](https://github.com/tuyencaovn/bkit-training/blob/master/doucment-annotaion.png | width=100)
+  ![https://github.com/tuyencaovn/bkit-training/blob/master/doucment-annotaion.png | width=50](https://github.com/tuyencaovn/bkit-training/blob/master/doucment-annotaion.png)
   * @Target
   * @Retention
  : annotation to say where in our program’s lifecycle our annotation applies.
