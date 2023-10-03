@@ -55,6 +55,21 @@
 * Meta Annotations
   * @Inherited
 : to make our annotation propagate from an annotated class to its subclasses.
+  ```java
+  @Inherited
+  @Target(ElementType.TYPE)
+  @Retention(RetentionPolicy.RUNTIME)
+  public @interface InheritedAnnotation {
+  }
+
+  @InheritedAnnotation
+  public class BaseClass {
+  }
+
+  public class DerivedClass extends BaseClass {
+  }
+  ...
+  ```
   * @Documented
   * @Target
   * @Retention
