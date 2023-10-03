@@ -83,21 +83,21 @@
   : defining a repeating annotation involves two steps:
     * Annotate Repeating Annotation with @Repeatable: Mark the annotation which can be repeated with @Repeatable annotation. This is a meta-annotation as it annotates an annotation.
     * Create a container annotation: Create an annotation which has an attribute which is an array of the Repeating Annotation type.
-  ```java
-  @Repeatable(Colors.class)
-  @interface Color {
-    String name();
-  }
+    ```java
+    @Repeatable(Colors.class)
+    @interface Color {
+      String name();
+    }
 
-  @Retention(RetentionPolicy.RUNTIME)
-  @interface Colors {
-    Color[] value();
-  }
-  @Color(name = "red")
-  @Color(name = "blue")
-  @Color(name = "green")
-  class Shirt {
-  }
+    @Retention(RetentionPolicy.RUNTIME)
+    @interface Colors {
+      Color[] value();
+    }
+    @Color(name = "red")
+    @Color(name = "blue")
+    @Color(name = "green")
+    class Shirt {
+    }
   ```
 
 # Custom Annotations
