@@ -73,6 +73,19 @@
   ...
   ```
   * @Documented
+  ```java
+  @Documented
+  @interface CustomAnnotation {
+    String value();
+  }
+
+  @CustomAnnotation("CA")
+  public class DocumentedAnnotation {
+    public static void main(String[] args) {
+      System.out.println("This is the main method");
+    }
+  }
+  ```
   * @Target
   * @Retention
  : annotation to say where in our program’s lifecycle our annotation applies.
