@@ -80,6 +80,22 @@
     * RetentionPolicy.CLASS – visible by the compiler (defaults)
     * RetentionPolicy.RUNTIME – visible by the compiler and the runtime
   * @Repeatable
+  ```java
+  @Repeatable(Colors.class)
+  @interface Color {
+    String name();
+  }
+
+  @Retention(RetentionPolicy.RUNTIME)
+  @interface Colors {
+    Color[] value();
+  }
+  @Color(name = "red")
+  @Color(name = "blue")
+  @Color(name = "green")
+  class Shirt {
+  }
+  ```
 
 # Custom Annotations
 
