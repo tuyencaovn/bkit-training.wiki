@@ -15,7 +15,32 @@
   * @Override
   * @Deprecated
   * @SafeVarArgs
+  ```java
+  @SafeVarargs
+  private void printStringVarargs(String... tests) {
+    for (String test : tests) {
+      System.out.println(test);
+    }
+  }
+  ```
   * @SuppressWarnings
+  :indicates we want to ignore certain warnings from a part of the code
+  ```java
+  @SuppressWarnings({"unchecked"})
+  public class SafeVarargsTest {
+
+    private void printString(String test1, String test2) {
+      System.out.println(test1);
+      System.out.println(test2);
+    }
+
+    private void printStringVarargs(String... tests) {
+      for (String test : tests) {
+        System.out.println(test);
+      }
+    }
+    ....
+  ```
   * @FunctionalInterface
   ```java
   @FunctionalInterface
