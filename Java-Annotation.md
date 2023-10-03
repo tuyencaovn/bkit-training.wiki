@@ -17,7 +17,22 @@
   * @SafeVarArgs
   * @SuppressWarnings
   * @FunctionalInterface
+  ```java
+  @FunctionalInterface
+   public interface Adder { 
+       // compiler complains that the interface is not a SAM
+       int add(int a, int b)
+       int div(int a, int b);
+   }
+
+   Adder adder = (a, b) -> a + b;
+  ```
 * Meta Annotations
+  * @Inherited
+  * @Documented
+  * @Target
+  * @Retention
+  * @Repeatable
 
 # Custom Annotations
 
