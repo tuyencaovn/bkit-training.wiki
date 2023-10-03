@@ -25,6 +25,8 @@
   ```
   * @SuppressWarnings
   :indicates we want to ignore certain warnings from a part of the code
+
+  [https://docs.oracle.com/en/java/javase/17/docs/specs/man/javac.html](https://docs.oracle.com/en/java/javase/17/docs/specs/man/javac.html)
   ```java
   @SuppressWarnings({"unchecked"})
   public class SafeVarargsTest {
