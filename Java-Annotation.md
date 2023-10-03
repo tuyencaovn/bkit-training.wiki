@@ -11,6 +11,14 @@
 
 ![https://media.geeksforgeeks.org/wp-content/uploads/20211110125455/JavaAnnotations.jpg](https://media.geeksforgeeks.org/wp-content/uploads/20211110125455/JavaAnnotations.jpg)
 
+* General Purpose Annotation
+  * @Override
+  * @Deprecated
+  * @SafeVarArgs
+  * @SuppressWarnings
+  * @FunctionalInterface
+* Meta Annotations
+
 # Custom Annotations
 
 
