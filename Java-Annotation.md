@@ -8,6 +8,29 @@
 
 * Annotation Categories
   * Marker Annotations
+  ```java
+  @Target(ElementType.TYPE)
+  @Retention(RetentionPolicy.RUNTIME)
+  public @interface CSV {}
+
+  @CSV
+  public class XYZClient {
+    ...
+  }
+
+  public class TestMarkerAnnotation {
+    public static void main(String[] args) {
+     XYZClient client = new XYZClient();
+     Class clientClass = client.getClass();
+
+       if (clientClass.isAnnotationPresent(CSV.class)){
+        System.out.println("Write client data to CSV.");
+       } else {
+        System.out.println("Write client data to Excel file.");
+       }
+    }
+  }
+  ```
   * Single-Value Annotations
   * Full Annotations
 
