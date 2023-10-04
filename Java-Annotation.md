@@ -119,7 +119,6 @@
     class Shirt {
     }
   ```
-
 # Custom Annotations
 
 > User-defined annotations can be used to annotate program elements, i.e. variables, constructors, methods, etc. These annotations can be applied just before the declaration of an element (constructor, method, classes, etc). 
