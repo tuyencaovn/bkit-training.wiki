@@ -20,6 +20,9 @@
   * @Override
   * @Deprecated
   * @SafeVarArgs
+
+  [https://www.tutorialspoint.com/what-is-heap-pollution-in-java-and-how-to-resolve-it](https://www.tutorialspoint.com/what-is-heap-pollution-in-java-and-how-to-resolve-it)
+
   ```java
   @SafeVarargs
   private void printStringSafeVarargs(List<String>... testStringLists) {
