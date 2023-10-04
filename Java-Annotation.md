@@ -134,6 +134,9 @@
   <img src="https://github.com/tuyencaovn/bkit-training/blob/master/doucment-annotaion.png" data-canonical-src="https://github.com/tuyencaovn/bkit-training/blob/master/doucment-annotaion.png" width="400" />
 
   * @Target
+
+  > If an @Target meta-annotation is not present on an annotation type T , then an annotation of type T may be written as a modifier for any declaration except a type parameter declaration.
+
    <img src="https://github.com/tuyencaovn/bkit-training/blob/master/target-annotation.png" data-canonical-src="https://github.com/tuyencaovn/bkit-training/blob/master/target-annotation.png" width="600" />
 
 
