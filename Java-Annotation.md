@@ -87,6 +87,8 @@
 
   * @Target
    <img src="https://github.com/tuyencaovn/bkit-training/blob/master/target-annotation.png" data-canonical-src="https://github.com/tuyencaovn/bkit-training/blob/master/target-annotation.png" width="600" />
+
+
   * @Retention
  : annotation to say where in our program’s lifecycle our annotation applies.
     * RetentionPolicy.SOURCE – visible by neither the compiler nor the runtime
