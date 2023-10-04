@@ -4,7 +4,7 @@
   * Annotations do not change the action of a compiled program.
   * Annotations help to associate metadata (information) to the program elements i.e. instance variables, constructors, methods, classes, etc.
   * Annotations are not pure comments as they can change the way a program is treated by the compiler.
-  * Annotations basically are used to provide additional information, so could be an alternative to XML and Java marker interfaces ( interfaces without any methods or fields).
+  * Annotations basically are used to provide additional information, so could be an alternative to XML and [Java marker interface](https://www.baeldung.com/java-marker-interfaces#marker-interface) ( interfaces without any methods or fields).
 
 * Annotation Categories
   * Marker Annotations
