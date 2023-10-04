@@ -172,13 +172,6 @@
   *  catch errors at compile time such as potential null pointer checks,
   *  customize runtime behavior based on the presence of a custom annotation.
 
-* Rules for custom annotations before implementing user-defined annotation:
-  *  AnnotationName is an interface.
-  *  The parameter should not be associated with method declarations and throws clause should not be used with method declaration.
-  *  Parameters will not have a null value but can have a default value.
-  *  Default value is optional.
-  *  The return type of method should be either primitive, enum, string, class name, or array of primitive, enum, string, or class name type.
-
 * Syntax
 ```java
 [Access Specifier] @interface<AnnotationName>
@@ -186,6 +179,14 @@
    DataType <Method Name>() [default value];
 }
 ```
+
+* Rules for custom annotations before implementing user-defined annotation:
+  *  AnnotationName is an interface.
+  *  The parameter should not be associated with method declarations and throws clause should not be used with method declaration.
+  *  Parameters will not have a null value but can have a default value.
+  *  Default value is optional.
+  *  The return type of method should be either primitive, enum, string, class name, or array of primitive, enum, string, or class name type.
+
 # Building a Real-World Annotation Processor
 
 # Reference Links
