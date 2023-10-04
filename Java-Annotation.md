@@ -1,6 +1,6 @@
 # Annotation Basics
 * Annotations are used to provide supplemental information about a program. 
-  * Annotations start with ‘@’.
+  * Annotations start with `@`.
   * Annotations do not change the action of a compiled program.
   * Annotations help to associate metadata (information) to the program elements i.e. instance variables, constructors, methods, classes, etc.
   * Annotations are not pure comments as they can change the way a program is treated by the compiler.
@@ -179,6 +179,13 @@
   *  Default value is optional.
   *  The return type of method should be either primitive, enum, string, class name, or array of primitive, enum, string, or class name type.
 
+* Syntax
+```java
+[Access Specifier] @interface<AnnotationName>
+{         
+   DataType <Method Name>() [default value];
+}
+```
 # Building a Real-World Annotation Processor
 
 # Reference Links
