@@ -139,9 +139,9 @@
 
   * @Retention
  : annotation to say where in our program’s lifecycle our annotation applies.
-    * RetentionPolicy.SOURCE – visible by neither the compiler nor the runtime
-    * RetentionPolicy.CLASS – visible by the compiler (defaults)
-    * RetentionPolicy.RUNTIME – visible by the compiler and the runtime
+    * RetentionPolicy.SOURCE – The annotation is only available in the source code and is not included in the compiled class files
+    * RetentionPolicy.CLASS – The annotation is included in the compiled class files but is not accessible at runtime through reflection. (defaults)
+    * RetentionPolicy.RUNTIME – The annotation is included in the compiled class files and can be accessed at runtime through reflection.
   * @Repeatable
   : defining a repeating annotation involves two steps:
     * Annotate Repeating Annotation with @Repeatable: Mark the annotation which can be repeated with @Repeatable annotation. This is a meta-annotation as it annotates an annotation.
