@@ -56,7 +56,26 @@
 # Built-in Annotation
 * General Purpose Annotation
   * @Override
+:mark a method that exists in a parent class, but that we want to override in a child class.
+  ```java
+  public class ParentClass {
+    public String getName() {...}
+  }
+
+  public class ChildClass extends ParentClass {
+    @Override
+    public String getname() {...}
+  }
+  ```
   * @Deprecated
+: marker annotation to mark that a method or type has been replaced with newer functionality.
+  ```java
+  @Deprecated(since = "4.5", forRemoval = true)
+  public void testLegacyFunction() {
+
+    System.out.println("This is a legacy function");
+  }
+  ```
   * @SafeVarArgs
 
   [https://www.tutorialspoint.com/what-is-heap-pollution-in-java-and-how-to-resolve-it](https://www.tutorialspoint.com/what-is-heap-pollution-in-java-and-how-to-resolve-it)
