@@ -1,16 +1,21 @@
 # Annotation Basics
 * Annotations are used to provide supplemental information about a program. 
-
   * Annotations start with ‘@’.
   * Annotations do not change the action of a compiled program.
   * Annotations help to associate metadata (information) to the program elements i.e. instance variables, constructors, methods, classes, etc.
   * Annotations are not pure comments as they can change the way a program is treated by the compiler.
   * Annotations basically are used to provide additional information, so could be an alternative to XML and Java marker interfaces ( interfaces without any methods or fields).
 
+* Annotation Categories
+  * Marker Annotations
+  * Single-Value Annotations
+  * Full Annotations
+
 * Hierarchy of Annotations in Java 
 
 ![https://media.geeksforgeeks.org/wp-content/uploads/20211110125455/JavaAnnotations.jpg](https://media.geeksforgeeks.org/wp-content/uploads/20211110125455/JavaAnnotations.jpg)
 
+# Built-in Annotation
 * General Purpose Annotation
   * @Override
   * @Deprecated
@@ -131,12 +136,6 @@
   *  Parameters will not have a null value but can have a default value.
   *  Default value is optional.
   *  The return type of method should be either primitive, enum, string, class name, or array of primitive, enum, string, or class name type.
-
-
-# Annotation Categories
-1. Marker Annotations
-2. Single-Value Annotations
-3. Full Annotations
 
 # Building a Real-World Annotation Processor
 
