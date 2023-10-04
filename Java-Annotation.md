@@ -131,8 +131,6 @@
 1. Marker Annotations
 2. Single-Value Annotations
 3. Full Annotations
-4. Type Annotations
-5. Repeating Annotations
 
 # Building a Real-World Annotation Processor
 
