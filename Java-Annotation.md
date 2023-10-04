@@ -32,7 +32,22 @@
   }
   ```
   * Single-Value Annotations
+  ```java
+  @Target(ElementType.TYPE)
+  @Retention(RetentionPolicy.RUNTIME)
+  public @interface SingleValueAnnotationCompany {
+    String value() default "ABC";
+  }
+  ```
   * Full Annotations
+  ```java
+  @Target(ElementType.TYPE)
+  @Retention(RetentionPolicy.RUNTIME)
+  public @interface Company{
+    String name() default "ABC";
+    String city() default "XYZ";
+  }
+  ```
 
 * Hierarchy of Annotations in Java 
 
