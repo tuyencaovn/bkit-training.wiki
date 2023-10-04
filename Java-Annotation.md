@@ -22,9 +22,11 @@
   * @SafeVarArgs
   ```java
   @SafeVarargs
-  private void printStringVarargs(String... tests) {
-    for (String test : tests) {
-      System.out.println(test);
+  private void printStringSafeVarargs(List<String>... testStringLists) {
+    for (List<String> testStringList : testStringLists) {
+      for (String testString : testStringList) {
+        System.out.println(testString);
+      }
     }
   }
   ```
