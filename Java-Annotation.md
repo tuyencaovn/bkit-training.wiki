@@ -164,12 +164,12 @@
   ```
 # Custom Annotations
 
-> User-defined annotations can be used to annotate program elements, i.e. variables, constructors, methods, etc. These annotations can be applied just before the declaration of an element (constructor, method, classes, etc). 
+> User-defined annotations can be used to annotate program elements, i.e. variables, constructors, methods, etc. These annotations can be applied just before the declaration of an element (constructor, method, classes, etc.). 
 
 * We can use custom annotations to
   *  Reduce repetition,
-  *  Automate the generation of boilerplate code,
-  *  Catch errors at compile time such as potential null pointer checks,
+  *  Automate the generation of boilerplate code.
+  *  Catch errors at compile time such as potential null pointer checks.
   *  Customize runtime behavior based on the presence of a custom annotation.
 
 * Syntax
