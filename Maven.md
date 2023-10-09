@@ -16,56 +16,56 @@
 
 # Maven Plugins
 
-Introduction to Maven plugins and their role.
+1. Introduction to Maven plugins and their role.
 
-Commonly used plugins: Compiler, Surefire, Failsafe, Javadoc, etc.
+2. Commonly used plugins: Compiler, Surefire, Failsafe, Javadoc, etc.
 
-Custom plugin development.
+3. Custom plugin development.
 
 # Maven Lifecycles, Phases, and Goals
 
-Understanding the default, clean, and site lifecycles.
+1. Understanding the default, clean, and site lifecycles.
 
-Exploring lifecycle phases like compile, test, package, install, deploy.
+2. Exploring lifecycle phases like compile, test, package, install, deploy.
 
-Associating plugins with lifecycle phases.
+3. Associating plugins with lifecycle phases.
 
 # Build Profiles
 
-Creating and configuring profiles.
+1. Creating and configuring profiles.
 
-Activation of profiles based on various conditions.
+2. Activation of profiles based on various conditions.
 
 # Maven Repositories
 
-Using and configuring Maven Central, local cache, and custom repositories.
+1. Using and configuring Maven Central, local cache, and custom repositories.
 
-Deploying artifacts to repositories.
+2. Deploying artifacts to repositories.
 
-Repository management using Nexus and Artifactory.
+3. Repository management using Nexus and Artifactory.
 
 # Multi-Module Projects
 
-Structuring and building multi-module (or multi-project) Maven setups.
+1. Structuring and building multi-module (or multi-project) Maven setups.
 
-Parent POMs and module inheritance.
+2. Parent POMs and module inheritance.
 
 # Version Management
 
-Semantic versioning in Maven.
+1. Semantic versioning in Maven.
 
-Handling SNAPSHOT versions.
+2. Handling SNAPSHOT versions.
 
-Dependency version conflict resolution.
+3. Dependency version conflict resolution.
 
 # Maven Archetypes
 
-Using archetypes for project scaffolding.
+1. Using archetypes for project scaffolding.
 
-Creating custom archetypes.
+2. Creating custom archetypes.
 
 # Maven Properties and Resource Filtering
 
-Using properties in POM files.
+1. Using properties in POM files.
 
-Resource filtering for environment-specific configurations.
+2. Resource filtering for environment-specific configurations.
