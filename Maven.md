@@ -9,7 +9,14 @@
 * install - install the package into the local repository, for use as a dependency in other projects locally
 * deploy - done in the build environment, copies the final package to the remote repository for sharing with other developers and projects.
 
-2. Introduction to Project Object Model (POM).
+2. Project Object Model (POM)
+
+The minimum requirement for a POM are the following:
+* project root
+* modelVersion - should be set to 4.0.0
+* groupId - the id of the project's group.
+* artifactId - the id of the artifact (project)
+* version - the version of the artifact under the specified group
 
 3. Maven repositories: Central, Local, and Remote.
 
