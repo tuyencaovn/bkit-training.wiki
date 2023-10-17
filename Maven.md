@@ -91,6 +91,7 @@ Maven plugin is - at its heart - a plugin execution framework; all work is done 
 [https://maven.apache.org/plugins/index.html](https://maven.apache.org/plugins/index.html)
 
 Custom plugin development.
+
 [https://maven.apache.org/guides/plugin/guide-java-plugin-development.html](https://maven.apache.org/guides/plugin/guide-java-plugin-development.html)
 
 # Multi-Module Projects
