@@ -83,7 +83,7 @@ A Maven plugin is a group of goals; however, these goals aren’t necessarily al
 [https://www.baeldung.com/maven-dependency-scopes](https://www.baeldung.com/maven-dependency-scopes)
 
 # Maven Plugins
-Maven is - at its heart - a plugin execution framework; all work is done by plugins.
+Maven plugin is - at its heart - a plugin execution framework; all work is done by plugins.
 * Build plugins will be executed during the build and they should be configured in the <build/> element from the POM.
 * Reporting plugins will be executed during the site generation and they should be configured in the <reporting/> element from the POM.
 * Available Plugins 
