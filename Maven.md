@@ -100,15 +100,3 @@ Custom plugin development.
 2. Handling SNAPSHOT versions.
 
 3. Dependency version conflict resolution.
-
-# Maven Archetypes
-
-1. Using archetypes for project scaffolding.
-
-2. Creating custom archetypes.
-
-# Maven Properties and Resource Filtering
-
-1. Using properties in POM files.
-
-2. Resource filtering for environment-specific configurations.
