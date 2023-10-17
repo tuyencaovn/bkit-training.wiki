@@ -4,11 +4,11 @@
 
 2. Project Object Model (POM)
 
-[https://maven.apache.org/guides/introduction/introduction-to-the-pom.html](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
+  [https://maven.apache.org/guides/introduction/introduction-to-the-pom.html](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
 
 3. Maven Settings
 
-[https://maven.apache.org/settings.html](https://maven.apache.org/settings.html)
+  [https://maven.apache.org/settings.html](https://maven.apache.org/settings.html)
 
 # Maven Repositories
 
