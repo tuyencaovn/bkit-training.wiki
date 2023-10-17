@@ -87,6 +87,7 @@ Maven plugin is - at its heart - a plugin execution framework; all work is done 
 * Build plugins will be executed during the build and they should be configured in the <build/> element from the POM.
 * Reporting plugins will be executed during the site generation and they should be configured in the <reporting/> element from the POM.
 * Available Plugins 
+
 [https://maven.apache.org/plugins/index.html](https://maven.apache.org/plugins/index.html)
 
 Custom plugin development.
