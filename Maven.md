@@ -71,9 +71,13 @@ A Maven plugin is a group of goals; however, these goals aren’t necessarily al
 
 2. Activation of profiles based on various conditions.
 
+[https://www.baeldung.com/maven-profiles](https://www.baeldung.com/maven-profiles)
+
 # Maven Dependencies
 
 1. Declaring and managing dependencies.
+[https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html)
+
 
 2. Dependency scopes: compile, provided, runtime, test, system, and import.
 
