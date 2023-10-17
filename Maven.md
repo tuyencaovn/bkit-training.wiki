@@ -9,7 +9,7 @@
 
 # Maven Repositories
 
-1. Using and configuring Maven Central, local cache, and custom repositories.
+![https://maven.apache.org/repository/maven-repositories.png](https://maven.apache.org/repository/maven-repositories.png)
 
 # Maven Lifecycles, Phases, and Goals
 
