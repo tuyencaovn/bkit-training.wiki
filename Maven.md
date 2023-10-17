@@ -21,6 +21,7 @@ There are three built-in lifecycles:
 * site: to create the project’s site documentation
 
 Each lifecycle consists of a sequence of phases. The default build lifecycle consists of 23 phases, as it’s the main build lifecycle.
+
 2. Maven Phase
 A Maven phase represents a stage in the Maven build lifecycle. Each phase is responsible for a specific task.
 The default build lifecycle phases:
