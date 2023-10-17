@@ -99,11 +99,3 @@ Custom plugin development.
 1. Structuring and building multi-module (or multi-project) Maven setups.
 
 2. Parent POMs and module inheritance.
-
-# Version Management
-
-1. Semantic versioning in Maven.
-
-2. Handling SNAPSHOT versions.
-
-3. Dependency version conflict resolution.
