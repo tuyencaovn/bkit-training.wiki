@@ -79,7 +79,7 @@ A Maven plugin is a group of goals; however, these goals aren’t necessarily al
 # Maven Dependencies
 
 1. Declaring and managing dependencies.
-[https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html)
+[https://www.baeldung.com/maven-dependencymanagement-vs-dependencies-tags](https://www.baeldung.com/maven-dependencymanagement-vs-dependencies-tags)
 
 
 2. Dependency scopes
