@@ -79,7 +79,8 @@ A Maven plugin is a group of goals; however, these goals aren’t necessarily al
 [https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html)
 
 
-2. Dependency scopes: compile, provided, runtime, test, system, and import.
+2. Dependency scopes
+[https://www.baeldung.com/maven-dependency-scopes](https://www.baeldung.com/maven-dependency-scopes)
 
 # Maven Plugins
 Maven is - at its heart - a plugin execution framework; all work is done by plugins.
