@@ -97,8 +97,3 @@ Custom plugin development.
 
 [https://maven.apache.org/guides/plugin/guide-java-plugin-development.html](https://maven.apache.org/guides/plugin/guide-java-plugin-development.html)
 
-# Multi-Module Projects
-
-1. Structuring and building multi-module (or multi-project) Maven setups.
-
-2. Parent POMs and module inheritance.
