@@ -97,3 +97,28 @@ Custom plugin development.
 
 [https://maven.apache.org/guides/plugin/guide-java-plugin-development.html](https://maven.apache.org/guides/plugin/guide-java-plugin-development.html)
 
+
+# Multi-Module Project with Maven
+1. Overview
+* A multi-module project is built from an aggregator POM that manages a group of submodules. In most cases, the aggregator is located in the project’s root directory and must have packaging of type pom.
+
+* The submodules are regular Maven projects, and they can be built separately or through the aggregator POM.
+
+* By building the project through the aggregator POM, each project that has a packaging type different from pom will result in a built archive file.
+
+2. Benefits of Using Multi-Modules
+* we may reduce duplication.
+* build our application’s modules in a single command
+* share a vast amount of configuration with other modules
+
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>22.0</version>
+    </dependency>
+</dependencies>
+```
+
