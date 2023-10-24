@@ -106,7 +106,11 @@ Custom plugin development.
 
 * By building the project through the aggregator POM, each project that has a packaging type different from pom will result in a built archive file.
 
-2. Benefits of Using Multi-Modules
+2. Components
+* Parent POM
+* Submodules
+
+3. Benefits of Using Multi-Modules
 * we may reduce duplication.
 * build our application’s modules in a single command
 * share a vast amount of configuration with other modules
