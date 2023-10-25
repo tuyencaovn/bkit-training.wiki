@@ -128,6 +128,40 @@ Custom plugin development.
 </dependencies>
 ```
 
+# Maven Deploy to Nexus
+1. Repository in pom
+```xml
+<distributionManagement>
+   <snapshotRepository>
+      <id>nexus-snapshots</id>
+      <url>http://localhost:8081/nexus/content/repositories/snapshots</url>
+   </snapshotRepository>
+</distributionManagement>
+```
+
+2. The Deploy Plugin
+```xml
+<plugin>
+   <artifactId>maven-deploy-plugin</artifactId>
+   <version>2.8.1</version>
+   <executions>
+      <execution>
+         <id>default-deploy</id>
+         <phase>deploy</phase>
+         <goals>
+            <goal>deploy</goal>
+         </goals>
+      </execution>
+   </executions>
+</plugin>
+```
+
+3. The Deployment Process
+> mvn clean deploy
+
+> mvn clean deploy -Dmaven.test.skip=true
+
+
 # Maven Release to Nexus
 1. Repository in the pom
 ```xml
