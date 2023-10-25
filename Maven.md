@@ -128,7 +128,132 @@ Custom plugin development.
 </dependencies>
 ```
 
-# Maven Deploy to Nexus
+# Dependency version conflict resolution
+1. Version Collision of Artifacts
+
+* Project structure
+```xml
+version-collision
+    project-a
+    project-b
+    project-collision
+```
+
+* pom files
+```xml
+<!-- a-pom -->
+<dependencies>
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>22.0</version>
+    </dependency>
+</dependencies>
+
+<!-- b-pom -->
+<dependencies>
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>29.0-jre</version>
+    </dependency>
+</dependencies>
+
+<!-- collision-pom -->
+<dependencies>
+    <dependency>
+        <groupId>com.baeldung</groupId>
+        <artifactId>project-a</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </dependency>
+    <dependency>
+        <groupId>com.baeldung</groupId>
+        <artifactId>project-b</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </dependency>
+</dependencies>
+
+```
+
+```java
+@Test
+public void whenVersionCollisionDoesNotExist_thenShouldCompile() {
+    assertThat(Futures.immediateVoidFuture(), notNullValue());
+}
+/*
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:testCompile (default-testCompile) on project project-collision: Compilation failure
+[ERROR] /tutorials/maven-all/version-collision/project-collision/src/test/java/com/baeldung/version/collision/VersionCollisionUnitTest.java:[12,27] cannot find symbol
+[ERROR]   symbol:   method immediateVoidFuture()
+[ERROR]   location: class com.google.common.util.concurrent.Futures
+*/
+```
+
+2. How to Resolve
+* Excluding a Transitive Dependency From an Artifact
+```xml
+<!-- collision-pom -->
+<dependencies>
+    <dependency>
+        <groupId>com.baeldung</groupId>
+        <artifactId>project-a</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+        <exclusions>
+            <exclusion>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava</artifactId>
+            </exclusion>
+        </exclusions>
+    </dependency>
+    <dependency>
+        <groupId>com.baeldung</groupId>
+        <artifactId>project-b</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </dependency>
+</dependencies>
+```
+
+* Using the dependencyManagement Section
+
+```xml
+<!-- collision-pom -->
+<dependencyManagement>
+   <dependencies>
+      <dependency>
+         <groupId>com.google.guava</groupId>
+         <artifactId>guava</artifactId>
+         <version>29.0-jre</version>
+      </dependency>
+   </dependencies>
+</dependencyManagement>
+```
+
+* Prevent Accidental Transitive Dependencies
+
+```xml
+<!-- collision-pom -->
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-enforcer-plugin</artifactId>
+    <version>3.0.0-M3</version>
+    <executions>
+        <execution>
+            <id>enforce-banned-dependencies</id>
+            <goals>
+                <goal>enforce</goal>
+            </goals>
+            <configuration>
+                <rules>
+                    <banTransitiveDependencies/>
+                </rules>
+            </configuration>
+        </execution>
+    </executions>
+</plugin>
+```
+
+
+# Maven Deploy and Rease to Nexus
+## Maven Deploy to Nexus
 1. Repository in pom
 ```xml
 <distributionManagement>
@@ -162,7 +287,7 @@ Custom plugin development.
 > mvn clean deploy -Dmaven.test.skip=true
 
 
-# Maven Release to Nexus
+## Maven Release to Nexus
 1. Repository in the pom
 ```xml
 <distributionManagement>
