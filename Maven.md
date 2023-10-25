@@ -126,3 +126,48 @@ Custom plugin development.
 </dependencies>
 ```
 
+# Maven Release to Nexus
+1. Repository in the pom
+```xml
+<distributionManagement>
+  <snapshotRepository>
+    <id>nexus-snapshots</id>
+    <name>maven-snapshots</name>
+    <url>http://139.59.110.202:8081/repository/maven-snapshots/</url>
+   </snapshotRepository>
+</distributionManagement>
+```
+2. SCM in the Maven pom
+```xml
+<scm>
+  <developerConnection>scm:git:https://github.com/tuyencaovn/demo-nexus.git</developerConnection>
+  <tag>v1.0</tag>
+</scm>
+```
+3. The Release Plugin
+
+```xml
+<plugin>
+   <groupId>org.apache.maven.plugins</groupId>
+   <artifactId>maven-release-plugin</artifactId>
+   <version>2.4.2</version>
+   <configuration>
+      <tagNameFormat>v@{project.version}</tagNameFormat>
+      <autoVersionSubmodules>true</autoVersionSubmodules>
+      <releaseProfiles>releases</releaseProfiles>
+   </configuration>
+</plugin>
+```
+4. The Release Process
+  * release:clean
+    * delete the release descriptor (release.properties)
+    * delete any backup POM files
+  * release:perform
+    * perform some checks – there should be no uncommitted changes and the project should depend on no SNAPSHOT dependencies
+    * change the version of the project in the pom file to a full release number (remove SNAPSHOT suffix) – in our example – 0.1
+    * run the project test suites
+    * commit and push the changes
+    * create the tag out of this non-SNAPSHOT versioned code
+    * increase the version of the project in the pom – in our example – 0.2-SNAPSHOT
+    * commit and push the changes
+
