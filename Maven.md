@@ -52,22 +52,24 @@ Each phase is a sequence of goals, and each goal is responsible for a specific t
 > mvn help:describe -Dcmd=PHASENAME
 
 A Maven plugin is a group of goals; however, these goals aren’t necessarily all bound to the same phase.
-<bu> ild>
->     <plugins>
->         <plugin>
->             <artifactId>maven-failsafe-plugin</artifactId>
->             <version>${maven.failsafe.version}</version>
->             <executions>
->                 <execution>
->                     <goals>
->                         <goal>integration-test</goal>
->                         <goal>verify</goal>
->                     </goals>
->                 </execution>
->             </executions>
->         </plugin>
->     </plugins>
-> </build>
+```xml
+<build>
+  <plugins>
+      <plugin>
+          <artifactId>maven-failsafe-plugin</artifactId>
+          <version>${maven.failsafe.version}</version>
+          <executions>
+              <execution>
+                  <goals>
+                      <goal>integration-test</goal>
+                      <goal>verify</goal>
+                  </goals>
+              </execution>
+          </executions>
+      </plugin>
+  </plugins>
+</build>
+```
 # Build Profiles
 
 1. Creating and configuring profiles.
